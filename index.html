@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>kunst schaffen. zeigen. sehen. hören. grenzenlos. — OFFFEN</title>
-<meta name="description" content="offfen — schaffensmenschen. zeigen. sehen. hören. weiterschaffen. ein raum für künstler: digital, regional, international, kontakte statt gewinn.">
+<meta name="description" content="offfen — schaffensmenschen. zeigen. sehen. hören. weiterschaffen. ein raum für künstler: digital, grenzenlos, kontakte statt gewinn.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="kunst schaffen. zeigen. sehen. hören. grenzenlos. — OFFFEN">
-<meta property="og:description" content="zeigen. sehen. hören. weiterschaffen. ein raum für künstler, digital, regional und international.">
+<meta property="og:description" content="zeigen. sehen. hören. weiterschaffen. ein raum für künstler, digital und international, ohne grenzen.">
 <meta property="og:image" content="https://offfen-schaffensmenschen.com/offfen-vorschau.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -16,17 +16,16 @@
 <meta property="og:locale" content="de_DE">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
-<noscript><link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"></noscript>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --dark:#2e2b24;
-    --cream:#efe6c8;
-    --paper-warm:#e6dab6;
-    --ink:#2e2b24;
-    --gold:#c9a227;
-    --beton:#a89f75;
-    --ziegel:#c9a227;
+    --dark:#2a2c2f;
+    --cream:#f1eee6;
+    --paper-warm:#e4e1d9;
+    --ink:#2a2c2f;
+    --gold:#5fa88a;
+    --beton:#9a9d9c;
+    --ziegel:#5fa88a;
   }
   *{ box-sizing:border-box; margin:0; padding:0; }
   html,body{
@@ -37,20 +36,20 @@
 
   header.site-header{
     display:flex; align-items:center; gap:0.9rem; padding:1.3rem 1.6rem;
-    border-bottom:1px solid rgba(239,230,200,0.12);
+    border-bottom:1px solid rgba(241,238,230,0.12);
   }
   header.site-header a.wordmark{
     font-family:'Space Grotesk', sans-serif; font-weight:400; font-size:0.85rem;
     letter-spacing:0.06em; color:var(--cream); text-decoration:none; opacity:0.85;
   }
   header.site-header nav{ margin-left:auto; display:flex; align-items:center; gap:1.6rem; }
-  header.site-header nav a{ font-size:0.85rem; color:rgba(239,230,200,0.55); text-decoration:none; }
+  header.site-header nav a{ font-size:0.85rem; color:rgba(241,238,230,0.55); text-decoration:none; }
 
   .lang-toggle{ display:flex; gap:0.3rem; font-size:0.8rem; letter-spacing:0.04em; }
   .lang-toggle button{
     background:none; border:none; font-family:'Work Sans', sans-serif;
     font-size:0.8rem; letter-spacing:0.04em; text-transform:lowercase;
-    color:rgba(239,230,200,0.5); cursor:pointer; padding:0.2rem 0.3rem;
+    color:rgba(241,238,230,0.5); cursor:pointer; padding:0.2rem 0.3rem;
   }
   .lang-toggle button.active{
     color:var(--cream); font-weight:600; border-bottom:2px solid var(--gold);
@@ -68,7 +67,7 @@
   .hero-logo{ margin-bottom:2.4rem; }
   .hero-logo img{
     width:min(360px, 60vw); height:auto; border-radius:4px;
-    box-shadow:0 10px 40px rgba(0,0,0,0.45), 0 0 60px rgba(205,185,138,0.10);
+    box-shadow:0 10px 40px rgba(0,0,0,0.45), 0 0 60px rgba(95,168,138,0.10);
   }
 
   .eyebrow{
@@ -81,7 +80,7 @@
     font-size:clamp(2rem, 6vw, 4.2rem); line-height:1.1; letter-spacing:-0.01em;
     color:var(--cream);
   }
-  .manifest .strike{ position:relative; color:rgba(239,230,200,0.3); }
+  .manifest .strike{ position:relative; color:rgba(241,238,230,0.3); }
   .manifest .strike::after{
     content:""; position:absolute; left:-2%; right:-2%; top:50%; height:0.06em;
     background:var(--ziegel); transform:translateY(-50%) rotate(-2deg);
@@ -89,7 +88,7 @@
 
   .no-list{
     font-family:'Space Grotesk', sans-serif; font-weight:500;
-    font-size:clamp(1.1rem, 2.4vw, 1.5rem); color:rgba(239,230,200,0.55);
+    font-size:clamp(1.1rem, 2.4vw, 1.5rem); color:rgba(241,238,230,0.55);
     margin-top:1.8rem;
   }
   .no-list .strike{ position:relative; }
@@ -99,7 +98,7 @@
   }
 
   .lede{
-    font-size:clamp(1.05rem, 2vw, 1.3rem); color:rgba(239,230,200,0.75);
+    font-size:clamp(1.05rem, 2vw, 1.3rem); color:rgba(241,238,230,0.75);
     max-width:52ch; margin:2.2rem auto 0; line-height:1.55;
   }
 
@@ -111,22 +110,22 @@
     text-decoration:none; font-weight:600; font-size:0.92rem; border-radius:2px;
   }
   .cta.primary{ background:var(--gold); color:var(--dark); }
-  .cta.secondary{ border:1.5px solid rgba(239,230,200,0.5); color:var(--cream); }
+  .cta.secondary{ border:1.5px solid rgba(241,238,230,0.5); color:var(--cream); }
   .cta.primary:hover{ background:var(--cream); }
   .cta.secondary:hover{ background:var(--cream); color:var(--dark); border-color:var(--cream); }
 
   .disciplines-strip{
     display:flex; flex-wrap:wrap; justify-content:center; gap:0.6rem;
-    margin-top:3.4rem; padding-top:2.2rem; border-top:1px solid rgba(239,230,200,0.14);
+    margin-top:3.4rem; padding-top:2.2rem; border-top:1px solid rgba(241,238,230,0.14);
   }
   .discipline-tag{
-    font-size:0.8rem; padding:0.4rem 0.9rem; border:1px solid rgba(239,230,200,0.22);
-    border-radius:2px; color:rgba(239,230,200,0.7);
+    font-size:0.8rem; padding:0.4rem 0.9rem; border:1px solid rgba(241,238,230,0.22);
+    border-radius:2px; color:rgba(241,238,230,0.7);
   }
 
   .statement{
     text-align:center; margin:2vh 0 8vh; padding:3.4rem 0;
-    border-top:1px solid rgba(239,230,200,0.12); border-bottom:1px solid rgba(239,230,200,0.12);
+    border-top:1px solid rgba(241,238,230,0.12); border-bottom:1px solid rgba(241,238,230,0.12);
   }
   .statement p{
     font-family:'Space Grotesk', sans-serif; font-weight:500;
@@ -140,7 +139,7 @@
     font-family:'Space Grotesk', sans-serif; font-weight:500; font-size:clamp(1.4rem, 3vw, 2.1rem);
     color:var(--cream);
   }
-  .ideen-werden .sub{ font-size:1rem; color:rgba(239,230,200,0.7); margin:1rem auto 0; max-width:40ch; }
+  .ideen-werden .sub{ font-size:1rem; color:rgba(241,238,230,0.7); margin:1rem auto 0; max-width:40ch; }
   .ideen-werden .cta{ display:inline-block; margin-top:1.8rem; }
 
   .warum{
@@ -161,7 +160,7 @@
 
   .was-fuer-wen{
     display:grid; grid-template-columns:repeat(3, 1fr); gap:2.2rem;
-    margin:0 0 8vh; padding-top:3.4rem; border-top:1px solid rgba(239,230,200,0.14);
+    margin:0 0 8vh; padding-top:3.4rem; border-top:1px solid rgba(241,238,230,0.14);
   }
   .was-fuer-wen .col{ text-align:left; }
   .was-fuer-wen .col .label{
@@ -169,7 +168,7 @@
     color:var(--gold); font-weight:600; margin-bottom:0.9rem;
   }
   .was-fuer-wen .col p{
-    font-size:0.98rem; color:rgba(239,230,200,0.8); line-height:1.6;
+    font-size:0.98rem; color:rgba(241,238,230,0.8); line-height:1.6;
   }
   @media (max-width: 760px){
     .was-fuer-wen{ grid-template-columns:1fr; gap:2rem; }
@@ -177,9 +176,9 @@
 
   footer{
     padding:2rem 0 3rem; font-size:0.78rem; letter-spacing:0.02em; line-height:1.8;
-    color:rgba(239,230,200,0.5);
+    color:rgba(241,238,230,0.5);
   }
-  footer a{ color:rgba(239,230,200,0.7); text-decoration:underline; text-decoration-color:rgba(239,230,200,0.3); }
+  footer a{ color:rgba(241,238,230,0.7); text-decoration:underline; text-decoration-color:rgba(241,238,230,0.3); }
 
   @media (max-width: 640px){ .cta-row{ flex-direction:column; } .cta{ justify-content:center; } }
 
@@ -191,14 +190,14 @@
   .raum .raum-swipe{ margin-top:0.2rem; font-size:0.78rem; letter-spacing:0.22em; text-transform:lowercase; color:var(--gold); opacity:0.85; }
   .raum .raum-label{ font-size:0.78rem; letter-spacing:0.3em; text-transform:lowercase; color:var(--gold); font-weight:600; margin-bottom:1.2rem; }
   .raum .raum-link{ margin-top:1.2rem; font-size:0.9rem; letter-spacing:0.08em; text-transform:lowercase; }
-  .raum .raum-link a{ color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(205,185,138,0.5); }
+  .raum .raum-link a{ color:var(--gold); text-decoration:none; border-bottom:1px solid rgba(95,168,138,0.5); }
   .raum .raum-link a:hover{ color:var(--cream); }
-  .raum .raum-text{ font-family:'Space Grotesk', sans-serif; font-weight:500; font-size:clamp(1.05rem,2vw,1.3rem); color:rgba(239,230,200,0.8); max-width:46ch; margin:1rem auto 0; line-height:1.5; }
+  .raum .raum-text{ font-family:'Space Grotesk', sans-serif; font-weight:500; font-size:clamp(1.05rem,2vw,1.3rem); color:rgba(241,238,230,0.8); max-width:46ch; margin:1rem auto 0; line-height:1.5; }
   .werk{ text-align:center; margin:0 auto 8vh; }
   .werk figure{ display:inline-block; max-width:min(520px, 88vw); }
   .werk img{ width:100%; height:auto; display:block; border-radius:4px; box-shadow:0 14px 40px rgba(0,0,0,0.45); }
   .werk figcaption{ margin-top:1.1rem; font-family:'Space Grotesk', sans-serif; font-weight:500; font-size:1.05rem; color:var(--cream); }
-  .werk .werk-credit{ display:inline-block; margin-top:0.7rem; font-family:'Work Sans', sans-serif; font-weight:400; font-size:0.82rem; letter-spacing:0.08em; text-transform:lowercase; color:var(--cream); opacity:0.85; text-decoration:none; border-bottom:1px solid rgba(239,230,200,0.35); }
+  .werk .werk-credit{ display:inline-block; margin-top:0.7rem; font-family:'Work Sans', sans-serif; font-weight:400; font-size:0.82rem; letter-spacing:0.08em; text-transform:lowercase; color:var(--cream); opacity:0.85; text-decoration:none; border-bottom:1px solid rgba(241,238,230,0.35); }
   .werk .werk-credit:hover{ opacity:1; border-bottom-color:var(--gold); }
   .werk figcaption small{ display:block; margin-top:0.35rem; font-family:'Work Sans', sans-serif; font-weight:400; font-size:0.78rem; letter-spacing:0.18em; text-transform:lowercase; color:var(--gold); }
 
@@ -213,17 +212,17 @@
   .werk figcaption{ font-family:'Jost', sans-serif; letter-spacing:0.06em; text-transform:lowercase; }
   .werk figcaption small{ font-family:'Jost', sans-serif; letter-spacing:0.28em; }
   .cta{ font-family:'Jost', sans-serif; text-transform:lowercase; letter-spacing:0.18em; font-weight:600; font-size:0.8rem; border-radius:0; padding:1.05rem 1.9rem; }
-  .cta.primary{ background:var(--gold); color:#2e2b24; }
+  .cta.primary{ background:var(--gold); color:#2a2c2f; }
   .cta.primary:hover{ background:var(--cream); }
   .hero-logo img, .werk img, .warum{ border-radius:0; }
-  .hero-logo img{ box-shadow:0 18px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(239,230,200,0.12); }
-  .werk img{ box-shadow:0 18px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(239,230,200,0.12); }
+  .hero-logo img{ box-shadow:0 18px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(241,238,230,0.12); }
+  .werk img{ box-shadow:0 18px 50px rgba(0,0,0,0.5), 0 0 0 1px rgba(241,238,230,0.12); }
   .warum{ background:var(--paper-warm); box-shadow:0 20px 50px rgba(0,0,0,0.4); }
-  .warum .body{ color:rgba(46,43,36,0.78); }
-  .statement{ border-color:rgba(239,230,200,0.2); }
-  .was-fuer-wen{ border-color:rgba(239,230,200,0.2); }
-  .was-fuer-wen .col{ border-top:1px solid rgba(239,230,200,0.2); padding-top:1.1rem; }
-  header.site-header{ border-bottom-color:rgba(239,230,200,0.2); }
+  .warum .body{ color:rgba(42,44,47,0.78); }
+  .statement{ border-color:rgba(241,238,230,0.2); }
+  .was-fuer-wen{ border-color:rgba(241,238,230,0.2); }
+  .was-fuer-wen .col{ border-top:1px solid rgba(241,238,230,0.2); padding-top:1.1rem; }
+  header.site-header{ border-bottom-color:rgba(241,238,230,0.2); }
 
   /* alles klein geschrieben */
   body{ text-transform:lowercase; }
@@ -232,7 +231,7 @@
   .was-fuer-wen .col .label, .werk figcaption small{ letter-spacing:0.22em; }
 
   /* ===== Ausbruch ohne Effekt: keine Signalfarbe, kein Kippen ===== */
-  :root{ --gold:#efe6c8; --ziegel:#efe6c8; }
+  :root{ --gold:#f1eee6; --ziegel:#f1eee6; }
   /* die Farbe kommt von den Werken und vom Logo, nicht von der Seite */
   .eyebrow, .was-fuer-wen .col .label, .werk figcaption small, section p[style*="color:var(--gold)"]{ color:var(--beton) !important; }
   /* "raum" und "illusionen" sind hohl: ein leerer Raum, eine Illusion */
@@ -240,10 +239,10 @@
   .warum .headline .gold{ color:var(--ink); text-decoration:underline; text-decoration-thickness:3px; text-underline-offset:0.18em; }
   /* durchgestrichen bleibt, nur in Weiß */
   .manifest .strike::after, .no-list .strike::after{ background:var(--cream); transform:translateY(-50%); height:0.05em; }
-  .insta a, .insta-link{ border-bottom-color:rgba(239,230,200,0.5); }
+  .insta a, .insta-link{ border-bottom-color:rgba(241,238,230,0.5); }
   header.site-header nav a:hover{ color:var(--cream); }
   .lang-toggle button.active{ border-bottom-color:var(--cream); }
-  .cta.primary{ background:var(--cream); color:#2e2b24; }
+  .cta.primary{ background:var(--cream); color:#2a2c2f; }
 
   /* das Werk bricht aus dem Raster aus: größer als die Spalte, über die Linien, die Linien enden davor */
   .werk{ position:relative; z-index:5; text-align:left; max-width:1000px; margin:0 auto 12vh; padding:0 1.8rem; }
@@ -271,9 +270,9 @@
   @media (max-width: 520px){ .manifest{ font-size:clamp(1.55rem, 7.2vw, 2.2rem); } }
 
   /* das Wort "offfen" im Text ist immer das Original-Logo */
-  .logo-inline{ height:1.5em; width:auto; display:inline-block; vertical-align:-0.42em; margin:0 0.1em; box-shadow:0 0 0 1px rgba(239,230,200,0.18); }
+  .logo-inline{ height:1.5em; width:auto; display:inline-block; vertical-align:-0.42em; margin:0 0.1em; box-shadow:0 0 0 1px rgba(241,238,230,0.18); }
   .eyebrow .logo-inline{ height:2.3em; vertical-align:-0.8em; }
-  .warum .logo-inline{ height:1.25em; vertical-align:-0.3em; box-shadow:0 0 0 1px rgba(46,43,36,0.2); }
+  .warum .logo-inline{ height:1.25em; vertical-align:-0.3em; box-shadow:0 0 0 1px rgba(42,44,47,0.2); }
   .warum .body .logo-inline{ height:1.5em; vertical-align:-0.42em; }
 
   /* Gezeichnete Linien nach Skizze: Zeile 1 offen und gesprengt, Zeile 2 geschlossen */
@@ -288,7 +287,7 @@
   /* Schweif über "grenzen": Linie, Schnecke, Ausbruch nach oben rechts */
   .manifest .flick{ position:absolute; left:-1.55em; top:-0.62em; width:2.6em; height:1.1em; overflow:visible; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round; pointer-events:none; }
   /* wellige Unterkante von Zeile 1 */
-  .manifest .l1::after{ content:""; position:absolute; left:-0.5em; right:0; bottom:-0.14em; height:0.2em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='12' viewBox='0 0 60 12'%3E%3Cpath d='M-2 6 Q15 -1 30 6 T62 6' fill='none' stroke='%23c75a3a' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x; background-size:1.3em 100%; }
+  .manifest .l1::after{ content:""; position:absolute; left:-0.5em; right:0; bottom:-0.14em; height:0.2em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='12' viewBox='0 0 60 12'%3E%3Cpath d='M-2 6 Q15 -1 30 6 T62 6' fill='none' stroke='%235fa88a' stroke-width='1.5'/%3E%3C/svg%3E") repeat-x; background-size:1.3em 100%; }
   /* rechte Klammer und gerade Schlusslinie um Zeile 2 */
   .manifest .frame::after{ content:""; position:absolute; right:-0.5em; top:-0.15em; bottom:-0.3em; width:0; border-right:2px solid currentColor; }
   .manifest .l2::after{ content:""; position:absolute; left:-0.5em; right:-0.5em; bottom:-0.02em; border-bottom:2px solid currentColor; }
@@ -298,20 +297,20 @@
   .eyebrow{ margin-bottom:2.8rem; }
 
   /* ===== Variante B: Senfgelb als Akzent, weiche Schrift ===== */
-  :root{ --cream:#efe6c8; --gold:#cdb98a; --ziegel:#cdb98a; }
+  :root{ --cream:#f1eee6; --gold:#5fa88a; --ziegel:#5fa88a; }
   .eyebrow, .was-fuer-wen .col .label, .werk figcaption small{ color:var(--gold) !important; }
-  .cta.primary{ background:var(--gold); color:#2e2b24; }
+  .cta.primary{ background:var(--gold); color:#2a2c2f; }
   .cta.primary:hover{ background:#e0cfa6; }
-  .cta.secondary{ border-color:rgba(205,185,138,0.65); color:var(--gold); }
-  .cta.secondary:hover{ background:var(--gold); color:#2e2b24; border-color:var(--gold); }
+  .cta.secondary{ border-color:rgba(95,168,138,0.65); color:var(--gold); }
+  .cta.secondary:hover{ background:var(--gold); color:#2a2c2f; border-color:var(--gold); }
   .lang-toggle button.active{ border-bottom-color:var(--gold); }
   .manifest .frame::before, .manifest .frame::after, .manifest .sp::before, .manifest .l2::after, .manifest .l2::before{ border-color:var(--gold); }
   .manifest .flick{ stroke:var(--gold); }
-  .insta a{ border-bottom-color:rgba(205,185,138,0.7); }
+  .insta a{ border-bottom-color:rgba(95,168,138,0.7); }
 
   /* linien um "wir sprengen grenzen" in terrakotta */
-  .manifest .frame::before, .manifest .frame::after, .manifest .sp::before, .manifest .l2::after, .manifest .l2::before{ border-color:#c75a3a; }
-  .manifest .flick{ stroke:#c75a3a; }
+  .manifest .frame::before, .manifest .frame::after, .manifest .sp::before, .manifest .l2::after, .manifest .l2::before{ border-color:#5fa88a; }
+  .manifest .flick{ stroke:#5fa88a; }
   /* "kein feed. ein raum." in der offfen-schrift */
   .raum .raum-label{ font-family:'Jost',sans-serif; font-weight:600; text-transform:lowercase; letter-spacing:0.02em; font-size:clamp(1.7rem,6.4vw,2.6rem); line-height:1.05; color:var(--cream); margin-bottom:1.4rem; }
 
@@ -326,25 +325,25 @@
             mask:linear-gradient(90deg, transparent 0, #000 6%, #000 55%, rgba(0,0,0,0.35) 70%, #000 82%, transparent 100%); }
 
   /* ===== Gründer ===== */
-  .gruender{ max-width:760px; margin:0 auto 9vh; padding:2.2rem 1.8rem 0; border-top:1px solid rgba(239,230,200,0.14); display:flex; gap:1.8rem; align-items:center; text-align:left; }
-  .gruender .foto{ width:150px; height:200px; flex-shrink:0; border:1.5px solid #cdb98a; padding:5px; }
+  .gruender{ max-width:760px; margin:0 auto 9vh; padding:2.2rem 1.8rem 0; border-top:1px solid rgba(241,238,230,0.14); display:flex; gap:1.8rem; align-items:center; text-align:left; }
+  .gruender .foto{ width:150px; height:200px; flex-shrink:0; border:1.5px solid #5fa88a; padding:5px; }
   .gruender .foto img{ width:100%; height:100%; object-fit:cover; display:block; filter:none; }
-  .gruender .label{ font-size:0.74rem; letter-spacing:0.2em; text-transform:lowercase; color:#cdb98a; font-weight:600; margin-bottom:0.5rem; }
+  .gruender .label{ font-size:0.74rem; letter-spacing:0.2em; text-transform:lowercase; color:#5fa88a; font-weight:600; margin-bottom:0.5rem; }
   .gruender .name{ font-family:'Jost',sans-serif; font-size:1.5rem; font-weight:500; text-transform:lowercase; color:var(--cream); }
-  .gruender .rolle{ font-size:0.88rem; color:rgba(239,230,200,0.6); text-transform:lowercase; margin:0.2rem 0 0.8rem; }
-  .gruender .text{ font-size:0.98rem; line-height:1.6; color:rgba(239,230,200,0.8); }
-  .gruender a{ color:#cdb98a; text-decoration:none; border-bottom:1px solid rgba(205,185,138,0.5); font-size:0.84rem; letter-spacing:0.12em; text-transform:lowercase; display:inline-block; margin-top:0.8rem; }
+  .gruender .rolle{ font-size:0.88rem; color:rgba(241,238,230,0.6); text-transform:lowercase; margin:0.2rem 0 0.8rem; }
+  .gruender .text{ font-size:0.98rem; line-height:1.6; color:rgba(241,238,230,0.8); }
+  .gruender a{ color:#5fa88a; text-decoration:none; border-bottom:1px solid rgba(95,168,138,0.5); font-size:0.84rem; letter-spacing:0.12em; text-transform:lowercase; display:inline-block; margin-top:0.8rem; }
   @media (max-width:560px){ .gruender{ flex-direction:column; align-items:flex-start; gap:1.2rem; } }
 
   /* ===== Skizze: Raum mit Tür, Kreidestriche freihand ===== */
   .manifest .frame::before,.manifest .frame::after,.manifest .sp::before,.manifest .l2::after,.manifest .l2::before{ border:0 !important; filter:none !important; opacity:1; background-repeat:repeat-y; background-size:14px 360px; }
-  .manifest .frame::before{ width:14px; left:calc(-0.5em - 7px); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='360' viewBox='0 0 14 360'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='3' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M6.0 0.0 L6.1 10.0 L5.9 20.0 L6.1 30.0 L6.2 40.0 L5.7 50.0 L5.1 60.0 L5.5 70.0 L5.2 80.0 L5.1 90.0 L5.7 100.0 L5.6 110.0 L6.0 120.0 L6.0 130.0 L6.2 140.0 L5.7 150.0 L5.9 160.0 L6.3 170.0 L6.4 180.0 L6.7 190.0 L6.9 200.0 L6.3 210.0 L6.7 220.0 L6.8 230.0 L6.5 240.0 L6.0 250.0 L6.4 260.0 L6.4 270.0 L6.6 280.0 L7.1 290.0 L7.3 300.0 L7.7 310.0 L7.5 320.0 L7.7 330.0 L7.6 340.0 L7.7 350.0 L7.7 360.0 ' fill='none' stroke='%23c75a3a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M5.8 0.0 L5.4 10.0 L6.0 20.0 L5.9 30.0 L6.1 40.0 L5.8 50.0 L5.8 60.0 L5.7 70.0 L5.5 80.0 L5.6 90.0 L5.7 100.0 L6.3 110.0 L6.5 120.0 L7.1 130.0 L7.6 140.0 L7.9 150.0 L7.9 160.0 L7.4 170.0 L7.9 180.0 L7.9 190.0 L7.9 200.0 L7.9 210.0 L7.9 220.0 L7.5 230.0 L7.9 240.0 L7.9 250.0 L7.6 260.0 L7.0 270.0 L7.5 280.0 L7.9 290.0 L7.3 300.0 L7.7 310.0 L7.6 320.0 L7.1 330.0 L6.8 340.0 L7.2 350.0 L7.7 360.0 ' fill='none' stroke='%23c75a3a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M6.4 0.0 L5.7 10.0 L6.0 20.0 L5.8 30.0 L6.4 40.0 L7.1 50.0 L7.1 60.0 L7.9 70.0 L7.6 80.0 L7.0 90.0 L7.1 100.0 L6.4 110.0 L5.9 120.0 L5.7 130.0 L5.9 140.0 L5.4 150.0 L4.6 160.0 L5.2 170.0 L4.9 180.0 L5.7 190.0 L6.3 200.0 L6.1 210.0 L6.0 220.0 L6.1 230.0 L6.3 240.0 L6.4 250.0 L6.5 260.0 L6.7 270.0 L7.4 280.0 L7.4 290.0 L7.3 300.0 L7.7 310.0 L7.3 320.0 L7.0 330.0 L7.7 340.0 L7.8 350.0 L7.8 360.0 ' fill='none' stroke='%23c75a3a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); }
-  .manifest .frame::after{ width:14px; right:calc(-0.5em - 7px); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='360' viewBox='0 0 14 360'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='8' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M6.7 0.0 L7.2 10.0 L6.8 20.0 L7.0 30.0 L6.5 40.0 L6.2 50.0 L6.8 60.0 L6.5 70.0 L6.6 80.0 L6.6 90.0 L6.5 100.0 L6.5 110.0 L6.1 120.0 L6.5 130.0 L6.0 140.0 L5.7 150.0 L5.7 160.0 L5.7 170.0 L5.7 180.0 L6.2 190.0 L6.0 200.0 L5.7 210.0 L5.7 220.0 L6.3 230.0 L5.7 240.0 L5.9 250.0 L5.7 260.0 L5.9 270.0 L5.7 280.0 L6.0 290.0 L6.0 300.0 L6.1 310.0 L6.6 320.0 L6.7 330.0 L6.3 340.0 L5.8 350.0 L6.3 360.0 ' fill='none' stroke='%23c75a3a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M7.3 0.0 L8.0 10.0 L8.1 20.0 L8.4 30.0 L8.9 40.0 L8.6 50.0 L8.4 60.0 L8.9 70.0 L8.4 80.0 L8.8 90.0 L8.2 100.0 L8.5 110.0 L8.8 120.0 L9.4 130.0 L9.4 140.0 L9.4 150.0 L8.9 160.0 L8.4 170.0 L8.5 180.0 L8.5 190.0 L7.9 200.0 L8.5 210.0 L8.5 220.0 L8.8 230.0 L8.4 240.0 L8.0 250.0 L7.3 260.0 L7.1 270.0 L6.8 280.0 L6.7 290.0 L6.5 300.0 L7.0 310.0 L7.5 320.0 L7.1 330.0 L6.9 340.0 L6.4 350.0 L6.7 360.0 ' fill='none' stroke='%23c75a3a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M6.9 0.0 L7.4 10.0 L7.0 20.0 L6.3 30.0 L6.7 40.0 L6.4 50.0 L5.9 60.0 L5.8 70.0 L5.5 80.0 L5.5 90.0 L5.5 100.0 L5.5 110.0 L5.7 120.0 L5.5 130.0 L5.5 140.0 L5.5 150.0 L5.5 160.0 L5.5 170.0 L5.5 180.0 L6.0 190.0 L6.0 200.0 L6.3 210.0 L7.1 220.0 L6.4 230.0 L5.6 240.0 L5.5 250.0 L5.5 260.0 L5.6 270.0 L6.0 280.0 L5.8 290.0 L6.5 300.0 L5.7 310.0 L6.3 320.0 L5.8 330.0 L6.4 340.0 L5.7 350.0 L6.4 360.0 ' fill='none' stroke='%23c75a3a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); background-position:0 -90px; }
-  .manifest .sp::before{ height:14px; top:calc(-0.14em - 7px); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='14' viewBox='0 0 360 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0.0 7.9 L10.0 8.1 L20.0 8.5 L30.0 9.0 L40.0 9.0 L50.0 9.0 L60.0 8.4 L70.0 8.4 L80.0 8.9 L90.0 9.0 L100.0 9.0 L110.0 8.5 L120.0 8.5 L130.0 8.2 L140.0 8.3 L150.0 8.3 L160.0 7.8 L170.0 7.4 L180.0 7.2 L190.0 7.7 L200.0 8.0 L210.0 7.6 L220.0 7.9 L230.0 7.5 L240.0 7.6 L250.0 7.2 L260.0 6.6 L270.0 7.0 L280.0 6.7 L290.0 6.4 L300.0 7.0 L310.0 7.4 L320.0 7.2 L330.0 7.7 L340.0 7.8 L350.0 8.0 L360.0 7.6 ' fill='none' stroke='%23c75a3a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M0.0 7.0 L10.0 7.7 L20.0 8.2 L30.0 8.0 L40.0 7.8 L50.0 7.3 L60.0 6.8 L70.0 6.2 L80.0 5.9 L90.0 6.1 L100.0 5.4 L110.0 5.6 L120.0 5.4 L130.0 5.2 L140.0 5.6 L150.0 5.6 L160.0 5.3 L170.0 5.3 L180.0 5.6 L190.0 5.2 L200.0 5.8 L210.0 5.2 L220.0 5.5 L230.0 6.0 L240.0 5.3 L250.0 5.7 L260.0 5.5 L270.0 5.7 L280.0 5.2 L290.0 5.2 L300.0 5.2 L310.0 5.8 L320.0 5.4 L330.0 5.7 L340.0 6.3 L350.0 7.0 L360.0 6.7 ' fill='none' stroke='%23c75a3a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M0.0 6.4 L10.0 6.9 L20.0 6.3 L30.0 6.7 L40.0 7.1 L50.0 7.7 L60.0 7.0 L70.0 7.7 L80.0 7.0 L90.0 6.8 L100.0 7.0 L110.0 7.6 L120.0 7.4 L130.0 8.0 L140.0 8.1 L150.0 7.8 L160.0 7.5 L170.0 7.0 L180.0 6.3 L190.0 5.8 L200.0 6.1 L210.0 6.9 L220.0 6.3 L230.0 5.6 L240.0 6.4 L250.0 6.4 L260.0 6.3 L270.0 5.9 L280.0 6.0 L290.0 6.5 L300.0 6.5 L310.0 6.3 L320.0 5.6 L330.0 6.3 L340.0 5.5 L350.0 5.5 L360.0 6.1 ' fill='none' stroke='%23c75a3a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); background-repeat:repeat-x; background-size:360px 14px; }
-  .manifest .l2::after{ height:14px; bottom:calc(-0.02em - 7px); left:calc(-0.5em - 7px); right:auto; width:calc(66% + 0.5em); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='14' viewBox='0 0 360 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0.0 7.9 L10.0 8.1 L20.0 8.5 L30.0 9.0 L40.0 9.0 L50.0 9.0 L60.0 8.4 L70.0 8.4 L80.0 8.9 L90.0 9.0 L100.0 9.0 L110.0 8.5 L120.0 8.5 L130.0 8.2 L140.0 8.3 L150.0 8.3 L160.0 7.8 L170.0 7.4 L180.0 7.2 L190.0 7.7 L200.0 8.0 L210.0 7.6 L220.0 7.9 L230.0 7.5 L240.0 7.6 L250.0 7.2 L260.0 6.6 L270.0 7.0 L280.0 6.7 L290.0 6.4 L300.0 7.0 L310.0 7.4 L320.0 7.2 L330.0 7.7 L340.0 7.8 L350.0 8.0 L360.0 7.6 ' fill='none' stroke='%23c75a3a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M0.0 7.0 L10.0 7.7 L20.0 8.2 L30.0 8.0 L40.0 7.8 L50.0 7.3 L60.0 6.8 L70.0 6.2 L80.0 5.9 L90.0 6.1 L100.0 5.4 L110.0 5.6 L120.0 5.4 L130.0 5.2 L140.0 5.6 L150.0 5.6 L160.0 5.3 L170.0 5.3 L180.0 5.6 L190.0 5.2 L200.0 5.8 L210.0 5.2 L220.0 5.5 L230.0 6.0 L240.0 5.3 L250.0 5.7 L260.0 5.5 L270.0 5.7 L280.0 5.2 L290.0 5.2 L300.0 5.2 L310.0 5.8 L320.0 5.4 L330.0 5.7 L340.0 6.3 L350.0 7.0 L360.0 6.7 ' fill='none' stroke='%23c75a3a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M0.0 6.4 L10.0 6.9 L20.0 6.3 L30.0 6.7 L40.0 7.1 L50.0 7.7 L60.0 7.0 L70.0 7.7 L80.0 7.0 L90.0 6.8 L100.0 7.0 L110.0 7.6 L120.0 7.4 L130.0 8.0 L140.0 8.1 L150.0 7.8 L160.0 7.5 L170.0 7.0 L180.0 6.3 L190.0 5.8 L200.0 6.1 L210.0 6.9 L220.0 6.3 L230.0 5.6 L240.0 6.4 L250.0 6.4 L260.0 6.3 L270.0 5.9 L280.0 6.0 L290.0 6.5 L300.0 6.5 L310.0 6.3 L320.0 5.6 L330.0 6.3 L340.0 5.5 L350.0 5.5 L360.0 6.1 ' fill='none' stroke='%23c75a3a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); background-repeat:repeat-x; background-size:360px 14px; background-position:-120px 0; }
-  .manifest .l2::before{ left:66%; margin-left:0; top:calc(100% - 14px); width:70px; height:46px; border:0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='46' viewBox='0 0 70 46'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='13' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29' fill='none' stroke='%23c75a3a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 7 L5.5 38' stroke-width='4.2' opacity='.85'/%3E%3Cpath d='M64 7 L64.5 38' stroke-width='4.2' opacity='.85'/%3E%3Cpath d='M7 8 L26 15 L26 41 L7 36' stroke-width='3' opacity='.8'/%3E%3Cpath d='M12 36 Q36 46 62 36' stroke-width='1.6' stroke-dasharray='6 5' opacity='.6'/%3E%3Ccircle cx='22' cy='28' r='1.4' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E") no-repeat; background-size:70px 46px; }
-  .manifest .l2 .rr{ position:absolute; left:calc(66% + 68px); right:calc(-0.5em - 7px); bottom:calc(-0.02em - 7px); height:14px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='14' viewBox='0 0 360 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0.0 7.9 L10.0 8.1 L20.0 8.5 L30.0 9.0 L40.0 9.0 L50.0 9.0 L60.0 8.4 L70.0 8.4 L80.0 8.9 L90.0 9.0 L100.0 9.0 L110.0 8.5 L120.0 8.5 L130.0 8.2 L140.0 8.3 L150.0 8.3 L160.0 7.8 L170.0 7.4 L180.0 7.2 L190.0 7.7 L200.0 8.0 L210.0 7.6 L220.0 7.9 L230.0 7.5 L240.0 7.6 L250.0 7.2 L260.0 6.6 L270.0 7.0 L280.0 6.7 L290.0 6.4 L300.0 7.0 L310.0 7.4 L320.0 7.2 L330.0 7.7 L340.0 7.8 L350.0 8.0 L360.0 7.6 ' fill='none' stroke='%23c75a3a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M0.0 7.0 L10.0 7.7 L20.0 8.2 L30.0 8.0 L40.0 7.8 L50.0 7.3 L60.0 6.8 L70.0 6.2 L80.0 5.9 L90.0 6.1 L100.0 5.4 L110.0 5.6 L120.0 5.4 L130.0 5.2 L140.0 5.6 L150.0 5.6 L160.0 5.3 L170.0 5.3 L180.0 5.6 L190.0 5.2 L200.0 5.8 L210.0 5.2 L220.0 5.5 L230.0 6.0 L240.0 5.3 L250.0 5.7 L260.0 5.5 L270.0 5.7 L280.0 5.2 L290.0 5.2 L300.0 5.2 L310.0 5.8 L320.0 5.4 L330.0 5.7 L340.0 6.3 L350.0 7.0 L360.0 6.7 ' fill='none' stroke='%23c75a3a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M0.0 6.4 L10.0 6.9 L20.0 6.3 L30.0 6.7 L40.0 7.1 L50.0 7.7 L60.0 7.0 L70.0 7.7 L80.0 7.0 L90.0 6.8 L100.0 7.0 L110.0 7.6 L120.0 7.4 L130.0 8.0 L140.0 8.1 L150.0 7.8 L160.0 7.5 L170.0 7.0 L180.0 6.3 L190.0 5.8 L200.0 6.1 L210.0 6.9 L220.0 6.3 L230.0 5.6 L240.0 6.4 L250.0 6.4 L260.0 6.3 L270.0 5.9 L280.0 6.0 L290.0 6.5 L300.0 6.5 L310.0 6.3 L320.0 5.6 L330.0 6.3 L340.0 5.5 L350.0 5.5 L360.0 6.1 ' fill='none' stroke='%23c75a3a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E") repeat-x; background-size:360px 14px; background-position:-200px 0; }
-  .manifest .l1::after{ filter:none; opacity:1; height:0.3em; bottom:-0.2em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='14' viewBox='0 0 480 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='4' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0 7 Q10.7 11.8 24.0 7.0 Q34.9 12.1 48.0 7.0 Q60.0 3.1 72.0 6.2 Q85.7 10.6 96.0 7.5 Q106.9 2.9 120.0 6.9 Q134.0 11.7 144.0 6.3 Q155.3 11.9 168.0 7.2 Q181.8 1.8 192.0 7.5 Q202.5 2.4 216.0 7.1 Q227.4 10.8 240.0 7.3 Q251.9 1.6 264.0 6.5 Q276.7 1.7 288.0 7.0 Q301.3 2.2 312.0 6.4 Q324.1 11.2 336.0 6.9 Q347.5 11.3 360.0 6.2 Q370.4 10.5 384.0 6.3 Q396.4 2.6 408.0 6.7 Q421.9 1.9 432.0 6.5 Q443.4 11.2 456.0 7.2 Q467.2 1.8 480.0 7.7' fill='none' stroke='%23c75a3a' stroke-width='2.4' stroke-linecap='round' opacity='.85'/%3E%3C/g%3E%3C/svg%3E") repeat-x; background-size:auto 100%; }
+  .manifest .frame::before{ width:14px; left:calc(-0.5em - 7px); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='360' viewBox='0 0 14 360'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='3' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M6.0 0.0 L6.1 10.0 L5.9 20.0 L6.1 30.0 L6.2 40.0 L5.7 50.0 L5.1 60.0 L5.5 70.0 L5.2 80.0 L5.1 90.0 L5.7 100.0 L5.6 110.0 L6.0 120.0 L6.0 130.0 L6.2 140.0 L5.7 150.0 L5.9 160.0 L6.3 170.0 L6.4 180.0 L6.7 190.0 L6.9 200.0 L6.3 210.0 L6.7 220.0 L6.8 230.0 L6.5 240.0 L6.0 250.0 L6.4 260.0 L6.4 270.0 L6.6 280.0 L7.1 290.0 L7.3 300.0 L7.7 310.0 L7.5 320.0 L7.7 330.0 L7.6 340.0 L7.7 350.0 L7.7 360.0 ' fill='none' stroke='%235fa88a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M5.8 0.0 L5.4 10.0 L6.0 20.0 L5.9 30.0 L6.1 40.0 L5.8 50.0 L5.8 60.0 L5.7 70.0 L5.5 80.0 L5.6 90.0 L5.7 100.0 L6.3 110.0 L6.5 120.0 L7.1 130.0 L7.6 140.0 L7.9 150.0 L7.9 160.0 L7.4 170.0 L7.9 180.0 L7.9 190.0 L7.9 200.0 L7.9 210.0 L7.9 220.0 L7.5 230.0 L7.9 240.0 L7.9 250.0 L7.6 260.0 L7.0 270.0 L7.5 280.0 L7.9 290.0 L7.3 300.0 L7.7 310.0 L7.6 320.0 L7.1 330.0 L6.8 340.0 L7.2 350.0 L7.7 360.0 ' fill='none' stroke='%235fa88a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M6.4 0.0 L5.7 10.0 L6.0 20.0 L5.8 30.0 L6.4 40.0 L7.1 50.0 L7.1 60.0 L7.9 70.0 L7.6 80.0 L7.0 90.0 L7.1 100.0 L6.4 110.0 L5.9 120.0 L5.7 130.0 L5.9 140.0 L5.4 150.0 L4.6 160.0 L5.2 170.0 L4.9 180.0 L5.7 190.0 L6.3 200.0 L6.1 210.0 L6.0 220.0 L6.1 230.0 L6.3 240.0 L6.4 250.0 L6.5 260.0 L6.7 270.0 L7.4 280.0 L7.4 290.0 L7.3 300.0 L7.7 310.0 L7.3 320.0 L7.0 330.0 L7.7 340.0 L7.8 350.0 L7.8 360.0 ' fill='none' stroke='%235fa88a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); }
+  .manifest .frame::after{ width:14px; right:calc(-0.5em - 7px); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='360' viewBox='0 0 14 360'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='8' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M6.7 0.0 L7.2 10.0 L6.8 20.0 L7.0 30.0 L6.5 40.0 L6.2 50.0 L6.8 60.0 L6.5 70.0 L6.6 80.0 L6.6 90.0 L6.5 100.0 L6.5 110.0 L6.1 120.0 L6.5 130.0 L6.0 140.0 L5.7 150.0 L5.7 160.0 L5.7 170.0 L5.7 180.0 L6.2 190.0 L6.0 200.0 L5.7 210.0 L5.7 220.0 L6.3 230.0 L5.7 240.0 L5.9 250.0 L5.7 260.0 L5.9 270.0 L5.7 280.0 L6.0 290.0 L6.0 300.0 L6.1 310.0 L6.6 320.0 L6.7 330.0 L6.3 340.0 L5.8 350.0 L6.3 360.0 ' fill='none' stroke='%235fa88a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M7.3 0.0 L8.0 10.0 L8.1 20.0 L8.4 30.0 L8.9 40.0 L8.6 50.0 L8.4 60.0 L8.9 70.0 L8.4 80.0 L8.8 90.0 L8.2 100.0 L8.5 110.0 L8.8 120.0 L9.4 130.0 L9.4 140.0 L9.4 150.0 L8.9 160.0 L8.4 170.0 L8.5 180.0 L8.5 190.0 L7.9 200.0 L8.5 210.0 L8.5 220.0 L8.8 230.0 L8.4 240.0 L8.0 250.0 L7.3 260.0 L7.1 270.0 L6.8 280.0 L6.7 290.0 L6.5 300.0 L7.0 310.0 L7.5 320.0 L7.1 330.0 L6.9 340.0 L6.4 350.0 L6.7 360.0 ' fill='none' stroke='%235fa88a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M6.9 0.0 L7.4 10.0 L7.0 20.0 L6.3 30.0 L6.7 40.0 L6.4 50.0 L5.9 60.0 L5.8 70.0 L5.5 80.0 L5.5 90.0 L5.5 100.0 L5.5 110.0 L5.7 120.0 L5.5 130.0 L5.5 140.0 L5.5 150.0 L5.5 160.0 L5.5 170.0 L5.5 180.0 L6.0 190.0 L6.0 200.0 L6.3 210.0 L7.1 220.0 L6.4 230.0 L5.6 240.0 L5.5 250.0 L5.5 260.0 L5.6 270.0 L6.0 280.0 L5.8 290.0 L6.5 300.0 L5.7 310.0 L6.3 320.0 L5.8 330.0 L6.4 340.0 L5.7 350.0 L6.4 360.0 ' fill='none' stroke='%235fa88a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); background-position:0 -90px; }
+  .manifest .sp::before{ height:14px; top:calc(-0.14em - 7px); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='14' viewBox='0 0 360 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0.0 7.9 L10.0 8.1 L20.0 8.5 L30.0 9.0 L40.0 9.0 L50.0 9.0 L60.0 8.4 L70.0 8.4 L80.0 8.9 L90.0 9.0 L100.0 9.0 L110.0 8.5 L120.0 8.5 L130.0 8.2 L140.0 8.3 L150.0 8.3 L160.0 7.8 L170.0 7.4 L180.0 7.2 L190.0 7.7 L200.0 8.0 L210.0 7.6 L220.0 7.9 L230.0 7.5 L240.0 7.6 L250.0 7.2 L260.0 6.6 L270.0 7.0 L280.0 6.7 L290.0 6.4 L300.0 7.0 L310.0 7.4 L320.0 7.2 L330.0 7.7 L340.0 7.8 L350.0 8.0 L360.0 7.6 ' fill='none' stroke='%235fa88a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M0.0 7.0 L10.0 7.7 L20.0 8.2 L30.0 8.0 L40.0 7.8 L50.0 7.3 L60.0 6.8 L70.0 6.2 L80.0 5.9 L90.0 6.1 L100.0 5.4 L110.0 5.6 L120.0 5.4 L130.0 5.2 L140.0 5.6 L150.0 5.6 L160.0 5.3 L170.0 5.3 L180.0 5.6 L190.0 5.2 L200.0 5.8 L210.0 5.2 L220.0 5.5 L230.0 6.0 L240.0 5.3 L250.0 5.7 L260.0 5.5 L270.0 5.7 L280.0 5.2 L290.0 5.2 L300.0 5.2 L310.0 5.8 L320.0 5.4 L330.0 5.7 L340.0 6.3 L350.0 7.0 L360.0 6.7 ' fill='none' stroke='%235fa88a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M0.0 6.4 L10.0 6.9 L20.0 6.3 L30.0 6.7 L40.0 7.1 L50.0 7.7 L60.0 7.0 L70.0 7.7 L80.0 7.0 L90.0 6.8 L100.0 7.0 L110.0 7.6 L120.0 7.4 L130.0 8.0 L140.0 8.1 L150.0 7.8 L160.0 7.5 L170.0 7.0 L180.0 6.3 L190.0 5.8 L200.0 6.1 L210.0 6.9 L220.0 6.3 L230.0 5.6 L240.0 6.4 L250.0 6.4 L260.0 6.3 L270.0 5.9 L280.0 6.0 L290.0 6.5 L300.0 6.5 L310.0 6.3 L320.0 5.6 L330.0 6.3 L340.0 5.5 L350.0 5.5 L360.0 6.1 ' fill='none' stroke='%235fa88a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); background-repeat:repeat-x; background-size:360px 14px; }
+  .manifest .l2::after{ height:14px; bottom:calc(-0.02em - 7px); left:calc(-0.5em - 7px); right:auto; width:calc(66% + 0.5em); background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='14' viewBox='0 0 360 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0.0 7.9 L10.0 8.1 L20.0 8.5 L30.0 9.0 L40.0 9.0 L50.0 9.0 L60.0 8.4 L70.0 8.4 L80.0 8.9 L90.0 9.0 L100.0 9.0 L110.0 8.5 L120.0 8.5 L130.0 8.2 L140.0 8.3 L150.0 8.3 L160.0 7.8 L170.0 7.4 L180.0 7.2 L190.0 7.7 L200.0 8.0 L210.0 7.6 L220.0 7.9 L230.0 7.5 L240.0 7.6 L250.0 7.2 L260.0 6.6 L270.0 7.0 L280.0 6.7 L290.0 6.4 L300.0 7.0 L310.0 7.4 L320.0 7.2 L330.0 7.7 L340.0 7.8 L350.0 8.0 L360.0 7.6 ' fill='none' stroke='%235fa88a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M0.0 7.0 L10.0 7.7 L20.0 8.2 L30.0 8.0 L40.0 7.8 L50.0 7.3 L60.0 6.8 L70.0 6.2 L80.0 5.9 L90.0 6.1 L100.0 5.4 L110.0 5.6 L120.0 5.4 L130.0 5.2 L140.0 5.6 L150.0 5.6 L160.0 5.3 L170.0 5.3 L180.0 5.6 L190.0 5.2 L200.0 5.8 L210.0 5.2 L220.0 5.5 L230.0 6.0 L240.0 5.3 L250.0 5.7 L260.0 5.5 L270.0 5.7 L280.0 5.2 L290.0 5.2 L300.0 5.2 L310.0 5.8 L320.0 5.4 L330.0 5.7 L340.0 6.3 L350.0 7.0 L360.0 6.7 ' fill='none' stroke='%235fa88a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M0.0 6.4 L10.0 6.9 L20.0 6.3 L30.0 6.7 L40.0 7.1 L50.0 7.7 L60.0 7.0 L70.0 7.7 L80.0 7.0 L90.0 6.8 L100.0 7.0 L110.0 7.6 L120.0 7.4 L130.0 8.0 L140.0 8.1 L150.0 7.8 L160.0 7.5 L170.0 7.0 L180.0 6.3 L190.0 5.8 L200.0 6.1 L210.0 6.9 L220.0 6.3 L230.0 5.6 L240.0 6.4 L250.0 6.4 L260.0 6.3 L270.0 5.9 L280.0 6.0 L290.0 6.5 L300.0 6.5 L310.0 6.3 L320.0 5.6 L330.0 6.3 L340.0 5.5 L350.0 5.5 L360.0 6.1 ' fill='none' stroke='%235fa88a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E"); background-repeat:repeat-x; background-size:360px 14px; background-position:-120px 0; }
+  .manifest .l2::before{ left:66%; margin-left:0; top:calc(100% - 14px); width:70px; height:46px; border:0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='70' height='46' viewBox='0 0 70 46'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='13' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29' fill='none' stroke='%235fa88a' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 7 L5.5 38' stroke-width='4.2' opacity='.85'/%3E%3Cpath d='M64 7 L64.5 38' stroke-width='4.2' opacity='.85'/%3E%3Cpath d='M7 8 L26 15 L26 41 L7 36' stroke-width='3' opacity='.8'/%3E%3Cpath d='M12 36 Q36 46 62 36' stroke-width='1.6' stroke-dasharray='6 5' opacity='.6'/%3E%3Ccircle cx='22' cy='28' r='1.4' stroke-width='2.4'/%3E%3C/g%3E%3C/svg%3E") no-repeat; background-size:70px 46px; }
+  .manifest .l2 .rr{ position:absolute; left:calc(66% + 68px); right:calc(-0.5em - 7px); bottom:calc(-0.02em - 7px); height:14px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='360' height='14' viewBox='0 0 360 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='5' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0.0 7.9 L10.0 8.1 L20.0 8.5 L30.0 9.0 L40.0 9.0 L50.0 9.0 L60.0 8.4 L70.0 8.4 L80.0 8.9 L90.0 9.0 L100.0 9.0 L110.0 8.5 L120.0 8.5 L130.0 8.2 L140.0 8.3 L150.0 8.3 L160.0 7.8 L170.0 7.4 L180.0 7.2 L190.0 7.7 L200.0 8.0 L210.0 7.6 L220.0 7.9 L230.0 7.5 L240.0 7.6 L250.0 7.2 L260.0 6.6 L270.0 7.0 L280.0 6.7 L290.0 6.4 L300.0 7.0 L310.0 7.4 L320.0 7.2 L330.0 7.7 L340.0 7.8 L350.0 8.0 L360.0 7.6 ' fill='none' stroke='%235fa88a' stroke-width='4.4' stroke-linecap='round' stroke-linejoin='round' opacity='0.82'/%3E%3Cpath d='M0.0 7.0 L10.0 7.7 L20.0 8.2 L30.0 8.0 L40.0 7.8 L50.0 7.3 L60.0 6.8 L70.0 6.2 L80.0 5.9 L90.0 6.1 L100.0 5.4 L110.0 5.6 L120.0 5.4 L130.0 5.2 L140.0 5.6 L150.0 5.6 L160.0 5.3 L170.0 5.3 L180.0 5.6 L190.0 5.2 L200.0 5.8 L210.0 5.2 L220.0 5.5 L230.0 6.0 L240.0 5.3 L250.0 5.7 L260.0 5.5 L270.0 5.7 L280.0 5.2 L290.0 5.2 L300.0 5.2 L310.0 5.8 L320.0 5.4 L330.0 5.7 L340.0 6.3 L350.0 7.0 L360.0 6.7 ' fill='none' stroke='%235fa88a' stroke-width='2.8' stroke-linecap='round' stroke-linejoin='round' opacity='0.55' stroke-dasharray='30 3 12 5 44 2'/%3E%3Cpath d='M0.0 6.4 L10.0 6.9 L20.0 6.3 L30.0 6.7 L40.0 7.1 L50.0 7.7 L60.0 7.0 L70.0 7.7 L80.0 7.0 L90.0 6.8 L100.0 7.0 L110.0 7.6 L120.0 7.4 L130.0 8.0 L140.0 8.1 L150.0 7.8 L160.0 7.5 L170.0 7.0 L180.0 6.3 L190.0 5.8 L200.0 6.1 L210.0 6.9 L220.0 6.3 L230.0 5.6 L240.0 6.4 L250.0 6.4 L260.0 6.3 L270.0 5.9 L280.0 6.0 L290.0 6.5 L300.0 6.5 L310.0 6.3 L320.0 5.6 L330.0 6.3 L340.0 5.5 L350.0 5.5 L360.0 6.1 ' fill='none' stroke='%235fa88a' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round' opacity='0.7' stroke-dasharray='18 6 40 3 9 4'/%3E%3C/g%3E%3C/svg%3E") repeat-x; background-size:360px 14px; background-position:-200px 0; }
+  .manifest .l1::after{ filter:none; opacity:1; height:0.3em; bottom:-0.2em; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='14' viewBox='0 0 480 14'%3E%3Cdefs%3E%3Cfilter id='c' x='-30%25' y='-30%25' width='160%25' height='160%25'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='4' result='n'/%3E%3CfeDisplacementMap in='SourceGraphic' in2='n' scale='2.4' result='d'/%3E%3CfeColorMatrix in='n' type='matrix' values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55' result='m'/%3E%3CfeComposite in='d' in2='m' operator='in'/%3E%3C/filter%3E%3C/defs%3E%3Cg filter='url%28%23c%29'%3E%3Cpath d='M0 7 Q10.7 11.8 24.0 7.0 Q34.9 12.1 48.0 7.0 Q60.0 3.1 72.0 6.2 Q85.7 10.6 96.0 7.5 Q106.9 2.9 120.0 6.9 Q134.0 11.7 144.0 6.3 Q155.3 11.9 168.0 7.2 Q181.8 1.8 192.0 7.5 Q202.5 2.4 216.0 7.1 Q227.4 10.8 240.0 7.3 Q251.9 1.6 264.0 6.5 Q276.7 1.7 288.0 7.0 Q301.3 2.2 312.0 6.4 Q324.1 11.2 336.0 6.9 Q347.5 11.3 360.0 6.2 Q370.4 10.5 384.0 6.3 Q396.4 2.6 408.0 6.7 Q421.9 1.9 432.0 6.5 Q443.4 11.2 456.0 7.2 Q467.2 1.8 480.0 7.7' fill='none' stroke='%235fa88a' stroke-width='2.4' stroke-linecap='round' opacity='.85'/%3E%3C/g%3E%3C/svg%3E") repeat-x; background-size:auto 100%; }
 
   /* Karussell: die zuletzt gezeigten Künstler, je ein Bild */
   .werk .werk-stage{ position:relative; width:100%; aspect-ratio:4/5; max-height:76vh; background:var(--dark); }
@@ -369,7 +368,7 @@
   .werk .blick-titel{ font-family:'Work Sans', sans-serif; font-size:0.82rem; letter-spacing:0.14em; text-transform:lowercase; color:var(--gold); margin:0 0 0.7rem; }
   .werk .blick-titel small{ color:var(--cream); opacity:0.6; letter-spacing:0.06em; margin-left:0.6rem; }
   .werk .blick-zeichen{ display:flex; flex-wrap:wrap; gap:0.6rem; }
-  .werk .blick-btn{ display:inline-flex; align-items:center; gap:0.5rem; font-family:'Work Sans', sans-serif; font-size:0.82rem; letter-spacing:0.06em; text-transform:lowercase; color:var(--cream); background:transparent; border:1px solid rgba(239,230,200,0.45); padding:0.45rem 0.8rem; cursor:pointer; }
+  .werk .blick-btn{ display:inline-flex; align-items:center; gap:0.5rem; font-family:'Work Sans', sans-serif; font-size:0.82rem; letter-spacing:0.06em; text-transform:lowercase; color:var(--cream); background:transparent; border:1px solid rgba(241,238,230,0.45); padding:0.45rem 0.8rem; cursor:pointer; }
   .werk .blick-btn:hover{ border-color:var(--gold); }
   .werk .blick-btn .blick-sym{ display:inline-block; width:1.1rem; text-align:center; font-size:0.95rem; line-height:1; }
   .werk .blick-btn .blick-zahl{ opacity:0.7; min-width:1ch; }
@@ -391,13 +390,13 @@
       <a href="/disziplinen.html">Zimmer</a>
       <div class="lang-toggle">
         <button type="button" data-lang="de" class="active">DE</button>
-        <span style="color:rgba(239,230,200,0.3);">/</span>
+        <span style="color:rgba(241,238,230,0.3);">/</span>
         <button type="button" data-lang="en">EN</button>
-        <span style="color:rgba(239,230,200,0.3);">/</span>
+        <span style="color:rgba(241,238,230,0.3);">/</span>
         <button type="button" data-lang="es">ES</button>
-        <span style="color:rgba(239,230,200,0.3);">/</span>
+        <span style="color:rgba(241,238,230,0.3);">/</span>
         <button type="button" data-lang="fr">FR</button>
-        <span style="color:rgba(239,230,200,0.3);">/</span>
+        <span style="color:rgba(241,238,230,0.3);">/</span>
         <button type="button" data-lang="it">IT</button>
       </div>
     </nav>
@@ -406,16 +405,16 @@
   <main>
     <section class="hero">
       <div class="hero-logo">
-        <img src="offfen-logo-klein.jpg" alt="OFFFEN Logo" width="720" height="499" fetchpriority="high" decoding="async">
+        <img src="offfen-logo.jpeg" alt="OFFFEN Logo">
       </div>
-      <p class="eyebrow"><img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen"> — Schaffensmenschen</p>
+      <p class="eyebrow"><img class="logo-inline" src="offfen-logo.jpeg" alt="offfen"> — Schaffensmenschen</p>
       <h1 class="manifest">
-        <span data-i18n="de" class="lang-active"><span class="frame"><span class="ln l1"><span class="sp">Wir sprengen</span> <span class="gr">Grenzen<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr1" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr1)" stroke="#c75a3a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Wir schaffen Raum.<span class="rr" aria-hidden="true"></span></span></span></span>
-        <span data-i18n="en"><span class="frame"><span class="ln l1"><span class="sp">We break</span> <span class="gr">boundaries<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr2" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr2)" stroke="#c75a3a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">We create space.<span class="rr" aria-hidden="true"></span></span></span></span><span data-i18n="es"><span class="frame"><span class="ln l1"><span class="sp">Rompemos</span> <span class="gr">límites<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr3" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr3)" stroke="#c75a3a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Creamos espacio.<span class="rr" aria-hidden="true"></span></span></span></span><span data-i18n="fr"><span class="frame"><span class="ln l1"><span class="sp">Nous brisons les</span> <span class="gr">limites<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr4" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr4)" stroke="#c75a3a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Nous créons de l'espace.<span class="rr" aria-hidden="true"></span></span></span></span><span data-i18n="it"><span class="frame"><span class="ln l1"><span class="sp">Rompiamo i</span> <span class="gr">confini<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr5" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr5)" stroke="#c75a3a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Creiamo spazio.<span class="rr" aria-hidden="true"></span></span></span></span>
+        <span data-i18n="de" class="lang-active"><span class="frame"><span class="ln l1"><span class="sp">Wir sprengen</span> <span class="gr">Grenzen<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr1" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="3" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr1)" stroke="#5fa88a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Wir schaffen Raum.<span class="rr" aria-hidden="true"></span></span></span></span>
+        <span data-i18n="en"><span class="frame"><span class="ln l1"><span class="sp">We break</span> <span class="gr">boundaries<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr2" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr2)" stroke="#5fa88a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">We create space.<span class="rr" aria-hidden="true"></span></span></span></span><span data-i18n="es"><span class="frame"><span class="ln l1"><span class="sp">Rompemos</span> <span class="gr">límites<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr3" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="5" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr3)" stroke="#5fa88a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Creamos espacio.<span class="rr" aria-hidden="true"></span></span></span></span><span data-i18n="fr"><span class="frame"><span class="ln l1"><span class="sp">Nous brisons les</span> <span class="gr">limites<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr4" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr4)" stroke="#5fa88a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Nous créons de l'espace.<span class="rr" aria-hidden="true"></span></span></span></span><span data-i18n="it"><span class="frame"><span class="ln l1"><span class="sp">Rompiamo i</span> <span class="gr">confini<svg class="flick" viewBox="0 0 260 110" aria-hidden="true"><defs><filter id="kr5" x="-10%" y="-30%" width="120%" height="160%"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" seed="6" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3" result="d"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.1 1.55" result="m"/><feComposite in="d" in2="m" operator="in"/></filter></defs><g filter="url(#kr5)" stroke="#5fa88a" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="4.6" opacity=".85"/><path d="M-2,56 C20,54 50,57 92,54 C116,52 134,50 140,32 C145,13 119,8 108,23 C97,37 112,55 134,50 C160,44 190,20 224,-7" stroke-width="2.2" transform="translate(1.2,1.4)" stroke-dasharray="26 4 14 6 40 3" opacity=".6"/></g></svg></span>.</span><span class="ln l2">Creiamo spazio.<span class="rr" aria-hidden="true"></span></span></span></span>
       </h1>
       <p class="lede">
-        <span data-i18n="de" class="lang-active">zeigen. sehen. hören. weiterschaffen.<br><br>offfen ist der ort dafür: ein raum für künstler, digital, regional und international. grenzen auf, kontakte statt gewinn.<br><br>zeig, was gerade entsteht — ein foto, eine skizze, eine frage. worauf wartest du?</span>
-        <span data-i18n="en">show. see. listen. keep creating.<br><br>offfen is the place for it: an open space for artists, digital, regional and international. open boundaries, contacts instead of profit.<br><br>show what's taking shape — a photo, a sketch, a question. what are you waiting for?</span><span data-i18n="es">mostrar. ver. escuchar. seguir creando.<br><br>offfen es el lugar para ello: un espacio abierto para artistas, digital, regional e internacional. fronteras abiertas, contactos en lugar de beneficio.<br><br>muestra lo que está surgiendo: una foto, un boceto, una pregunta. ¿qué esperas?</span><span data-i18n="fr">montrer. voir. écouter. continuer à créer.<br><br>offfen est le lieu pour cela : un espace ouvert aux artistes, numérique, régional et international. des frontières ouvertes, des contacts plutôt que du profit.<br><br>montre ce qui est en train de naître : une photo, une esquisse, une question. qu'attends-tu ?</span><span data-i18n="it">mostrare. vedere. continuare a creare.<br><br>offfen è il luogo giusto: uno spazio per artisti, digitale, regionale e internazionale. confini aperti, contatti invece di profitto.<br><br>mostra ciò che sta nascendo: una foto, uno schizzo, una domanda. cosa aspetti?</span>
+        <span data-i18n="de" class="lang-active">zeigen. sehen. hören. weiterschaffen.<br><br>offfen ist der ort dafür: ein raum für künstler, digital und international, ohne grenzen. grenzen auf, kontakte statt gewinn.<br><br>zeig, was gerade entsteht — ein foto, eine skizze, eine frage. worauf wartest du?</span>
+        <span data-i18n="en">show. see. listen. keep creating.<br><br>offfen is the place for it: an open space for artists, digital and international, without borders. open boundaries, contacts instead of profit.<br><br>show what's taking shape — a photo, a sketch, a question. what are you waiting for?</span><span data-i18n="es">mostrar. ver. escuchar. seguir creando.<br><br>offfen es el lugar para ello: un espacio abierto para artistas, digital e internacional, sin fronteras. fronteras abiertas, contactos en lugar de beneficio.<br><br>muestra lo que está surgiendo: una foto, un boceto, una pregunta. ¿qué esperas?</span><span data-i18n="fr">montrer. voir. écouter. continuer à créer.<br><br>offfen est le lieu pour cela : un espace ouvert aux artistes, numérique et international, sans frontières. des frontières ouvertes, des contacts plutôt que du profit.<br><br>montre ce qui est en train de naître : une photo, une esquisse, une question. qu'attends-tu ?</span><span data-i18n="it">mostrare. vedere. continuare a creare.<br><br>offfen è il luogo giusto: uno spazio per artisti, digitale e internazionale, senza confini. confini aperti, contatti invece di profitto.<br><br>mostra ciò che sta nascendo: una foto, uno schizzo, una domanda. cosa aspetti?</span>
       </p>
       <div class="cta-row">
         <a class="cta primary" href="mailto:raum@offfen-schaffensmenschen.com?subject=Ein%20Detail%20von%20mir">
@@ -431,50 +430,92 @@
     <section class="werk">
       <figure class="werk-karussell">
         <div class="werk-stage">
-          <img class="werk-img is-active" src="s-nasser-karussell.jpg" alt="Gemälde: eine junge Frau mit langen braunen Haaren und Holzperlenkette trägt ein dunkles, hirnartiges Gebilde auf dem Kopf, vor ihr Berge und ein Fluss" loading="eager" fetchpriority="high">
-          <img class="werk-img" src="s-sergio-karussell.jpg" alt="Zeichnung in Tusche und Buntstift: eine dicht gedrängte Stadt aus hohen Häusern mit vielen kleinen Fenstern und Spiralen" loading="lazy">
-          <img class="werk-img" src="s-steffen-karussell.jpg" alt="Foto: Bäume spiegeln sich in einer eisigen Wasserfläche" loading="lazy">
-          <img class="werk-img" src="s-matteo-karussell.jpg" alt="Gemälde in Rosa und Rot: zwei große Bögen laufen v-förmig zusammen, dazwischen eine Wüste und winzige Figuren" loading="lazy">
-          <img class="werk-img" src="s-larry-karussell.jpg" alt="Tuschearbeit auf schwarzem Grund: eine Figur mit Kapuze, das Gesicht heller, die Brust mit Tropfen und Strichen" loading="lazy">
-          <img class="werk-img" src="s-luna-karussell.jpg" alt="Linolschnitt in Rot und Gelb: eine Figur im Kleid hält gegen den Wind einen Regenschirm" loading="lazy">
-          <img class="werk-img" src="s-francis-karussell.jpg" alt="Zeichnung in Tusche und Aquarell: zwei Figuren halten sich an der Hand und gehen mit einem Hund am Strand entlang" loading="lazy">
-          <img class="werk-img" src="s-kelly-karussell.jpg" alt="Kohlezeichnung: eine Figur mit großen, dunkel umrandeten Augen und zerzaustem Haar, orange Ohrringe und Oberteil" loading="lazy">
-          <img class="werk-img" src="s-tina-karussell-masken.jpg" alt="Gemälde aus gemalten Masken in Gelb, Blau, Grau und Grün, die durch feine Fäden zu einem Netz verbunden sind" loading="lazy">
-          <img class="werk-img" src="s-burton-karussell.jpg" alt="Gemälde: ein schwarz umrandeter Kopf auf blauem Grund, das Gesicht aus bunten Flächen, Zeichen und Strichfiguren, ein rotes Auge, der Mund wie zugenäht" loading="lazy">
-          <img class="werk-img" src="s-tommy-karussell.jpg" alt="Gemälde in Öl auf dunklem Grund: ein Kopf aus bunten, federartigen Strichen, daneben eine Zigarette" loading="lazy">
-          <img class="werk-img" src="s-kirsten-karussell.jpg" alt="Abstraktes Gemälde aus ineinandergreifenden Figuren in Gelb, Rot, Blau und Weiß" loading="lazy">
-          <img class="werk-img" src="s-miguel-karussell.jpg" alt="Zwei schwarze Figuren, die sich gegenüberstehen, in weißen Linien gezeichnet auf hellem Grund" loading="lazy">
-          <img class="werk-img" src="s-johannes-karussell.jpg" alt="Ein Mann in Weiß sitzt an einem gedeckten Tisch, auf dem eine Flamme brennt" loading="lazy">
-          <img class="werk-img" src="s-zinnia-werk-3.jpg" alt="Großformatiges abstraktes Acrylbild: scharfe schwarze und weiße Formen auf Beige, mit einer türkisen Linie" loading="lazy">
-          <img class="werk-img" src="s-farbraum-karussell.jpg" alt="Abstraktes Acrylbild in Türkis, Orange und Rot, die Farben fließen in dicken, blattartigen Mustern ineinander" loading="lazy">
-          <img class="werk-img" src="s-claudia-karussell.jpg" alt="Gemaltes Porträt einer Frau mit Stirnband in Rot, Blau und Weiß, direkter Blick, Acryl in kräftigen Farben" loading="lazy">
-          <img class="werk-img" src="s-cino-karussell.jpg" alt="Gemaltes Porträt eines Mannes mit runder Brille und Hemd vor violettem Grund, in Linien und Flächen" loading="lazy">
-          <img class="werk-img" src="s-millan-karussell.jpg" alt="Gemaltes Porträt einer Person mit rotem Hut und rotem Pullover vor schwarzem Grund, im Goldrahmen" loading="lazy">
-          <img class="werk-img" src="s-roberto-karussell.jpg" alt="Gemälde einer Zimmerszene bei Mondschein: grüner Tisch, ein Pferd mit Hut, ein Kaktus und eine Figur am Fenster, in Blau, Grün und Gelb" loading="lazy">
-          <img class="werk-img" src="s-sara-werk-1.jpg" alt="Gemaltes Porträt einer Frau mit Sonnenbrille, in der sich etwas spiegelt, in blauer Jeansjacke, die Hände gefaltet" loading="lazy">
-          <img class="werk-img" src="s-izalord-werk-1.jpg" alt="Zwei Männer in dunklen Anzügen, von hinten gesehen, vor grauem Grund" loading="lazy">
-          <img class="werk-img" src="s-torres-werk-1.jpg" alt="Grüner Drache mit bunten Flügeln, der Feuer speit, vor blauem Grund" loading="lazy">
-          <img class="werk-img" src="s-nico-werk-2.jpg" alt="Ein Mann mit Hut und ernstem Blick, Öl auf Leinwand in dunklen Erdtönen" loading="lazy">
-          <img class="werk-img" src="s-horekb-werk-1.jpg" alt="Schwarze Tuschewolken und dunkle Kreise auf hellem Papier" loading="lazy">
-          <img class="werk-img" src="s-k-werk-1.jpg" alt="Digitale Zeichnung einer Frau mit rotem Hut und langem schwarzem Kleid" loading="lazy">
-          <img class="werk-img" src="s-k-karussell-2.jpg" alt="Kleines Mädchen mit großem rotem Haarschopf und gelber Laterne auf grauem Papier, daneben ein roter Balken und schwarze Tuschezeichen" loading="lazy">
-          <img class="werk-img" src="s-anna-werk-2.jpg" alt="Abstraktes Acrylbild in Magenta, Gelb, Weiß und Violett, dick aufgetragen" loading="lazy">
-          <img class="werk-img" src="s-lupo-werk-1.jpg" alt="Gemälde eines Malers vor der Staffelei, umgeben von lachenden Gesichtern, in Türkis und Blau" loading="lazy">
-          <img class="werk-img" src="s-anna-werk-1.jpg" alt="Abstraktes Gemälde in Weiß, Schwarz, Rot und Hellblau mit einem gelben Strich" loading="lazy">
-          <img class="werk-img" src="s-wsk-werk-1.jpg" alt="Bunter Diamant in Regenbogenfarben vor explodierenden Strahlen in Pink, Blau und Gelb" loading="lazy">
-          <img class="werk-img" src="s-dkr79-werk-1.jpg" alt="Gemälde in Türkis, Grün und Blau mit schwarzen Linien, darin ein rotes Auge" loading="lazy">
-          <img class="werk-img" src="s-pierre-werk-1.jpg" alt="Gemälde in dunklem Blau und Grün, aus dem Dunkel treten Umrisse hervor" loading="lazy">
-          <img class="werk-img" src="s-werk-nick-essence.jpg" alt="Ein gestreifter Fisch über einem jungen Mädchen mit dunklem Haar, Zeichnung in Schwarz auf hellem Grund" loading="lazy">
-          <img class="werk-img" src="s-lentini-stuhl.jpg" alt="Ein weißer Stuhl vor einem Grund aus Rot, Blau und Papierschichten" loading="lazy">
-          <img class="werk-img" src="s-lentini-mosca.jpg" alt="Grüne Tafel mit dem Wort MOSCA und einer großen Fliege mit orangen Facettenaugen" loading="lazy">
-          <img class="werk-img" src="s-lentini-hut.jpg" alt="Gelbe Figur mit Hut und breitem Grinsen in schwarzer Jacke vor rotem und blauem Grund" loading="lazy">
-          <img class="werk-img" src="s-kaan-werk-1.jpg" alt="Collage aus gestreiften Papieren in Gelb, Rosa und Grau" loading="lazy">
-          <img class="werk-img" src="s-samuel-cristo.jpg" alt="Schwarz-weißes Porträt mit Dornenkrone, Blick direkt in die Kamera" loading="lazy">
-          <img class="werk-img" src="s-luca-dietrich-werk-2.jpg" alt="Skulptur aus feinen schwarzen Linien, die sich zu einer schwebenden Form kreuzen" loading="lazy">
+          <img class="werk-img is-active" src="zbigniew-karussell.jpg" alt="Schwarz-weiße Malerei: ein Gesicht im Profil, das sich in Tintenflecken und Spritzern auflöst" loading="eager">
+          <img class="werk-img" src="jo-karussell.jpg" alt="Gemaltes Gesicht, zur Hälfte in Blau, zur Hälfte in Erdtönen, mit Strichen im Haar" loading="lazy">
+          <img class="werk-img" src="lasse-karussell.jpg" alt="Gemälde: ein orangeroter Vogel mit langem Schnabel und gestreiftem Hals vor blauem Grund" loading="lazy">
+          <img class="werk-img" src="glitter-karussell.jpg" alt="Gemälde: eine schlanke dunkle Figur mit Zylinder inmitten bunter Wirbel in Blau, Rot und Gelb" loading="lazy">
+          <img class="werk-img" src="imed-karussell.jpg" alt="Abstraktes Gemälde in Blau und Weiß über einem grauen Streifen, wie Regen über dem Meer" loading="lazy">
+          <img class="werk-img" src="jblue-karussell.jpg" alt="Gemälde: ein bärtiges Gesicht in Blau und Türkis, das wie aus Wasser oder Wolken auftaucht" loading="lazy">
+          <img class="werk-img" src="nasser-karussell.jpg" alt="Gemälde: eine junge Frau mit langen braunen Haaren und Holzperlenkette trägt ein dunkles, hirnartiges Gebilde auf dem Kopf, vor ihr Berge und ein Fluss" loading="eager">
+          <img class="werk-img" src="sergio-karussell.jpg" alt="Zeichnung in Tusche und Buntstift: eine dicht gedrängte Stadt aus hohen Häusern mit vielen kleinen Fenstern und Spiralen" loading="lazy">
+          <img class="werk-img" src="steffen-karussell.jpg" alt="Foto: Bäume spiegeln sich in einer eisigen Wasserfläche" loading="lazy">
+          <img class="werk-img" src="matteo-karussell.jpg" alt="Gemälde in Rosa und Rot: zwei große Bögen laufen v-förmig zusammen, dazwischen eine Wüste und winzige Figuren" loading="lazy">
+          <img class="werk-img" src="larry-karussell.jpg" alt="Tuschearbeit auf schwarzem Grund: eine Figur mit Kapuze, das Gesicht heller, die Brust mit Tropfen und Strichen" loading="lazy">
+          <img class="werk-img" src="luna-karussell.jpg" alt="Linolschnitt in Rot und Gelb: eine Figur im Kleid hält gegen den Wind einen Regenschirm" loading="lazy">
+          <img class="werk-img" src="francis-karussell.jpg" alt="Zeichnung in Tusche und Aquarell: zwei Figuren halten sich an der Hand und gehen mit einem Hund am Strand entlang" loading="lazy">
+          <img class="werk-img" src="kelly-karussell.jpg" alt="Kohlezeichnung: eine Figur mit großen, dunkel umrandeten Augen und zerzaustem Haar, orange Ohrringe und Oberteil" loading="lazy">
+          <img class="werk-img" src="tina-karussell-masken.jpg" alt="Gemälde aus gemalten Masken in Gelb, Blau, Grau und Grün, die durch feine Fäden zu einem Netz verbunden sind" loading="eager">
+          <img class="werk-img" src="burton-karussell.jpg" alt="Gemälde: ein schwarz umrandeter Kopf auf blauem Grund, das Gesicht aus bunten Flächen, Zeichen und Strichfiguren, ein rotes Auge, der Mund wie zugenäht" loading="lazy">
+          <img class="werk-img" src="tommy-karussell.jpg" alt="Gemälde in Öl auf dunklem Grund: ein Kopf aus bunten, federartigen Strichen, daneben eine Zigarette" loading="lazy">
+          <img class="werk-img" src="kirsten-karussell.jpg" alt="Abstraktes Gemälde aus ineinandergreifenden Figuren in Gelb, Rot, Blau und Weiß" loading="lazy">
+          <img class="werk-img" src="miguel-karussell.jpg" alt="Zwei schwarze Figuren, die sich gegenüberstehen, in weißen Linien gezeichnet auf hellem Grund" loading="lazy">
+          <img class="werk-img" src="johannes-karussell.jpg" alt="Ein Mann in Weiß sitzt an einem gedeckten Tisch, auf dem eine Flamme brennt" loading="lazy">
+          <img class="werk-img" src="zinnia-werk-3.jpg" alt="Großformatiges abstraktes Acrylbild: scharfe schwarze und weiße Formen auf Beige, mit einer türkisen Linie" loading="lazy">
+          <img class="werk-img" src="farbraum-karussell.jpg" alt="Abstraktes Acrylbild in Türkis, Orange und Rot, die Farben fließen in dicken, blattartigen Mustern ineinander" loading="lazy">
+          <img class="werk-img" src="claudia-karussell.jpg" alt="Gemaltes Porträt einer Frau mit Stirnband in Rot, Blau und Weiß, direkter Blick, Acryl in kräftigen Farben" loading="lazy">
+          <img class="werk-img" src="cino-karussell.jpg" alt="Gemaltes Porträt eines Mannes mit runder Brille und Hemd vor violettem Grund, in Linien und Flächen" loading="lazy">
+          <img class="werk-img" src="millan-karussell.jpg" alt="Gemaltes Porträt einer Person mit rotem Hut und rotem Pullover vor schwarzem Grund, im Goldrahmen" loading="lazy">
+          <img class="werk-img" src="roberto-karussell.jpg" alt="Gemälde einer Zimmerszene bei Mondschein: grüner Tisch, ein Pferd mit Hut, ein Kaktus und eine Figur am Fenster, in Blau, Grün und Gelb" loading="lazy">
+          <img class="werk-img" src="sara-werk-1.jpg" alt="Gemaltes Porträt einer Frau mit Sonnenbrille, in der sich etwas spiegelt, in blauer Jeansjacke, die Hände gefaltet" loading="lazy">
+          <img class="werk-img" src="izalord-werk-1.jpg" alt="Zwei Männer in dunklen Anzügen, von hinten gesehen, vor grauem Grund" loading="lazy">
+          <img class="werk-img" src="torres-werk-1.jpg" alt="Grüner Drache mit bunten Flügeln, der Feuer speit, vor blauem Grund" loading="lazy">
+          <img class="werk-img" src="nico-werk-2.jpg" alt="Ein Mann mit Hut und ernstem Blick, Öl auf Leinwand in dunklen Erdtönen" loading="lazy">
+          <img class="werk-img" src="horekb-werk-1.jpg" alt="Schwarze Tuschewolken und dunkle Kreise auf hellem Papier" loading="lazy">
+          <img class="werk-img" src="k-werk-1.jpg" alt="Digitale Zeichnung einer Frau mit rotem Hut und langem schwarzem Kleid" loading="lazy">
+          <img class="werk-img" src="k-karussell-2.jpg" alt="Kleines Mädchen mit großem rotem Haarschopf und gelber Laterne auf grauem Papier, daneben ein roter Balken und schwarze Tuschezeichen" loading="lazy">
+          <img class="werk-img" src="anna-werk-2.jpg" alt="Abstraktes Acrylbild in Magenta, Gelb, Weiß und Violett, dick aufgetragen" loading="lazy">
+          <img class="werk-img" src="lupo-werk-1.jpg" alt="Gemälde eines Malers vor der Staffelei, umgeben von lachenden Gesichtern, in Türkis und Blau" loading="lazy">
+          <img class="werk-img" src="anna-werk-1.jpg" alt="Abstraktes Gemälde in Weiß, Schwarz, Rot und Hellblau mit einem gelben Strich" loading="lazy">
+          <img class="werk-img" src="wsk-werk-1.jpg" alt="Bunter Diamant in Regenbogenfarben vor explodierenden Strahlen in Pink, Blau und Gelb" loading="lazy">
+          <img class="werk-img" src="dkr79-werk-1.jpg" alt="Gemälde in Türkis, Grün und Blau mit schwarzen Linien, darin ein rotes Auge" loading="lazy">
+          <img class="werk-img" src="pierre-werk-1.jpg" alt="Gemälde in dunklem Blau und Grün, aus dem Dunkel treten Umrisse hervor" loading="lazy">
+          <img class="werk-img" src="werk-nick-essence.webp" alt="Ein gestreifter Fisch über einem jungen Mädchen mit dunklem Haar, Zeichnung in Schwarz auf hellem Grund" loading="lazy">
+          <img class="werk-img" src="lentini-stuhl.jpg" alt="Ein weißer Stuhl vor einem Grund aus Rot, Blau und Papierschichten" loading="lazy">
+          <img class="werk-img" src="lentini-mosca.jpg" alt="Grüne Tafel mit dem Wort MOSCA und einer großen Fliege mit orangen Facettenaugen" loading="lazy">
+          <img class="werk-img" src="lentini-hut.jpg" alt="Gelbe Figur mit Hut und breitem Grinsen in schwarzer Jacke vor rotem und blauem Grund" loading="lazy">
+          <img class="werk-img" src="kaan-werk-1.jpg" alt="Collage aus gestreiften Papieren in Gelb, Rosa und Grau" loading="lazy">
+          <img class="werk-img" src="samuel-cristo.jpg" alt="Schwarz-weißes Porträt mit Dornenkrone, Blick direkt in die Kamera" loading="lazy">
+          <img class="werk-img" src="luca-dietrich-werk-2.jpg" alt="Skulptur aus feinen schwarzen Linien, die sich zu einer schwebenden Form kreuzen" loading="lazy">
         </div>
-        <div class="werk-dots"><button type="button" class="werk-dot is-active" aria-label="1 / 40"></button><button type="button" class="werk-dot" aria-label="2 / 40"></button><button type="button" class="werk-dot" aria-label="3 / 40"></button><button type="button" class="werk-dot" aria-label="4 / 40"></button><button type="button" class="werk-dot" aria-label="5 / 40"></button><button type="button" class="werk-dot" aria-label="6 / 40"></button><button type="button" class="werk-dot" aria-label="7 / 40"></button><button type="button" class="werk-dot" aria-label="8 / 40"></button><button type="button" class="werk-dot" aria-label="9 / 40"></button><button type="button" class="werk-dot" aria-label="10 / 40"></button><button type="button" class="werk-dot" aria-label="11 / 40"></button><button type="button" class="werk-dot" aria-label="12 / 40"></button><button type="button" class="werk-dot" aria-label="13 / 40"></button><button type="button" class="werk-dot" aria-label="14 / 40"></button><button type="button" class="werk-dot" aria-label="15 / 40"></button><button type="button" class="werk-dot" aria-label="16 / 40"></button><button type="button" class="werk-dot" aria-label="17 / 40"></button><button type="button" class="werk-dot" aria-label="18 / 40"></button><button type="button" class="werk-dot" aria-label="19 / 40"></button><button type="button" class="werk-dot" aria-label="20 / 40"></button><button type="button" class="werk-dot" aria-label="21 / 40"></button><button type="button" class="werk-dot" aria-label="22 / 40"></button><button type="button" class="werk-dot" aria-label="23 / 40"></button><button type="button" class="werk-dot" aria-label="24 / 40"></button><button type="button" class="werk-dot" aria-label="25 / 40"></button><button type="button" class="werk-dot" aria-label="26 / 40"></button><button type="button" class="werk-dot" aria-label="27 / 40"></button><button type="button" class="werk-dot" aria-label="28 / 40"></button><button type="button" class="werk-dot" aria-label="29 / 40"></button><button type="button" class="werk-dot" aria-label="30 / 40"></button><button type="button" class="werk-dot" aria-label="31 / 40"></button><button type="button" class="werk-dot" aria-label="32 / 40"></button><button type="button" class="werk-dot" aria-label="33 / 40"></button><button type="button" class="werk-dot" aria-label="34 / 40"></button><button type="button" class="werk-dot" aria-label="35 / 40"></button><button type="button" class="werk-dot" aria-label="36 / 40"></button><button type="button" class="werk-dot" aria-label="37 / 40"></button><button type="button" class="werk-dot" aria-label="38 / 40"></button><button type="button" class="werk-dot" aria-label="39 / 40"></button><button type="button" class="werk-dot" aria-label="40 / 40"></button></div>
+        <div class="werk-dots"><button type="button" class="werk-dot is-active" aria-label="1 / 46"></button><button type="button" class="werk-dot" aria-label="2 / 46"></button><button type="button" class="werk-dot" aria-label="3 / 46"></button><button type="button" class="werk-dot" aria-label="4 / 46"></button><button type="button" class="werk-dot" aria-label="5 / 46"></button><button type="button" class="werk-dot" aria-label="6 / 46"></button><button type="button" class="werk-dot" aria-label="7 / 46"></button><button type="button" class="werk-dot" aria-label="8 / 46"></button><button type="button" class="werk-dot" aria-label="9 / 46"></button><button type="button" class="werk-dot" aria-label="10 / 46"></button><button type="button" class="werk-dot" aria-label="11 / 46"></button><button type="button" class="werk-dot" aria-label="12 / 46"></button><button type="button" class="werk-dot" aria-label="13 / 46"></button><button type="button" class="werk-dot" aria-label="14 / 46"></button><button type="button" class="werk-dot" aria-label="15 / 46"></button><button type="button" class="werk-dot" aria-label="16 / 46"></button><button type="button" class="werk-dot" aria-label="17 / 46"></button><button type="button" class="werk-dot" aria-label="18 / 46"></button><button type="button" class="werk-dot" aria-label="19 / 46"></button><button type="button" class="werk-dot" aria-label="20 / 46"></button><button type="button" class="werk-dot" aria-label="21 / 46"></button><button type="button" class="werk-dot" aria-label="22 / 46"></button><button type="button" class="werk-dot" aria-label="23 / 46"></button><button type="button" class="werk-dot" aria-label="24 / 46"></button><button type="button" class="werk-dot" aria-label="25 / 46"></button><button type="button" class="werk-dot" aria-label="26 / 46"></button><button type="button" class="werk-dot" aria-label="27 / 46"></button><button type="button" class="werk-dot" aria-label="28 / 46"></button><button type="button" class="werk-dot" aria-label="29 / 46"></button><button type="button" class="werk-dot" aria-label="30 / 46"></button><button type="button" class="werk-dot" aria-label="31 / 46"></button><button type="button" class="werk-dot" aria-label="32 / 46"></button><button type="button" class="werk-dot" aria-label="33 / 46"></button><button type="button" class="werk-dot" aria-label="34 / 46"></button><button type="button" class="werk-dot" aria-label="35 / 46"></button><button type="button" class="werk-dot" aria-label="36 / 46"></button><button type="button" class="werk-dot" aria-label="37 / 46"></button><button type="button" class="werk-dot" aria-label="38 / 46"></button><button type="button" class="werk-dot" aria-label="39 / 46"></button><button type="button" class="werk-dot" aria-label="40 / 46"></button><button type="button" class="werk-dot" aria-label="41 / 46"></button><button type="button" class="werk-dot" aria-label="42 / 46"></button><button type="button" class="werk-dot" aria-label="43 / 46"></button><button type="button" class="werk-dot" aria-label="44 / 46"></button><button type="button" class="werk-dot" aria-label="45 / 46"></button><button type="button" class="werk-dot" aria-label="46 / 46"></button></div>
         <div class="werk-caps">
           <figcaption class="werk-cap is-active">
+            <span data-i18n="de" class="lang-active">Wo hört das Gesicht auf?</span><span data-i18n="en">Where does the face end?</span><span data-i18n="es">¿Dónde termina el rostro?</span><span data-i18n="fr">Où s’arrête le visage ?</span><span data-i18n="it">Dove finisce il volto?</span>
+            <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
+            <a class="werk-credit" href="profil-zbigniew-czapla.html"><span data-i18n="de" class="lang-active">Werk: Zbigniew Czapla</span><span data-i18n="en">Work: Zbigniew Czapla</span><span data-i18n="es">Obra: Zbigniew Czapla</span><span data-i18n="fr">Œuvre : Zbigniew Czapla</span><span data-i18n="it">Opera: Zbigniew Czapla</span></a>
+            <a class="werk-antwort" href="https://ig.me/m/offfen.schaffensmenschen" target="_blank" rel="noopener"><span data-i18n="de" class="lang-active">deine antwort per nachricht →</span><span data-i18n="en">your answer by message →</span><span data-i18n="es">tu respuesta por mensaje →</span><span data-i18n="fr">ta réponse par message →</span><span data-i18n="it">la tua risposta per messaggio →</span></a>
+          </figcaption>
+          <figcaption class="werk-cap">
+            <span data-i18n="de" class="lang-active">Welche Seite ist echt?</span><span data-i18n="en">Which side is real?</span><span data-i18n="es">¿Cuál lado es real?</span><span data-i18n="fr">Quel côté est réel ?</span><span data-i18n="it">Quale lato è reale?</span>
+            <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
+            <a class="werk-credit" href="profil-jo-oreguy.html"><span data-i18n="de" class="lang-active">Werk: Jo Oreguy</span><span data-i18n="en">Work: Jo Oreguy</span><span data-i18n="es">Obra: Jo Oreguy</span><span data-i18n="fr">Œuvre : Jo Oreguy</span><span data-i18n="it">Opera: Jo Oreguy</span></a>
+            <a class="werk-antwort" href="https://ig.me/m/offfen.schaffensmenschen" target="_blank" rel="noopener"><span data-i18n="de" class="lang-active">deine antwort per nachricht →</span><span data-i18n="en">your answer by message →</span><span data-i18n="es">tu respuesta por mensaje →</span><span data-i18n="fr">ta réponse par message →</span><span data-i18n="it">la tua risposta per messaggio →</span></a>
+          </figcaption>
+          <figcaption class="werk-cap">
+            <span data-i18n="de" class="lang-active">Was für ein Vogel ist das?</span><span data-i18n="en">What kind of bird is this?</span><span data-i18n="es">¿Qué pájaro es este?</span><span data-i18n="fr">Quel est cet oiseau ?</span><span data-i18n="it">Che uccello è questo?</span>
+            <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
+            <a class="werk-credit" href="profil-lasse-povlsen.html"><span data-i18n="de" class="lang-active">Werk: Lasse Povlsen</span><span data-i18n="en">Work: Lasse Povlsen</span><span data-i18n="es">Obra: Lasse Povlsen</span><span data-i18n="fr">Œuvre : Lasse Povlsen</span><span data-i18n="it">Opera: Lasse Povlsen</span></a>
+            <a class="werk-antwort" href="https://ig.me/m/offfen.schaffensmenschen" target="_blank" rel="noopener"><span data-i18n="de" class="lang-active">deine antwort per nachricht →</span><span data-i18n="en">your answer by message →</span><span data-i18n="es">tu respuesta por mensaje →</span><span data-i18n="fr">ta réponse par message →</span><span data-i18n="it">la tua risposta per messaggio →</span></a>
+          </figcaption>
+          <figcaption class="werk-cap">
+            <span data-i18n="de" class="lang-active">Wohin dreht sich der Wirbel?</span><span data-i18n="en">Where does the whirl turn?</span><span data-i18n="es">¿Hacia dónde gira el remolino?</span><span data-i18n="fr">Où tourne le tourbillon ?</span><span data-i18n="it">Dove gira il vortice?</span>
+            <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
+            <a class="werk-credit" href="profil-glitter-and-nightmares.html"><span data-i18n="de" class="lang-active">Werk: Glitter and Nightmares</span><span data-i18n="en">Work: Glitter and Nightmares</span><span data-i18n="es">Obra: Glitter and Nightmares</span><span data-i18n="fr">Œuvre : Glitter and Nightmares</span><span data-i18n="it">Opera: Glitter and Nightmares</span></a>
+            <a class="werk-antwort" href="https://ig.me/m/offfen.schaffensmenschen" target="_blank" rel="noopener"><span data-i18n="de" class="lang-active">deine antwort per nachricht →</span><span data-i18n="en">your answer by message →</span><span data-i18n="es">tu respuesta por mensaje →</span><span data-i18n="fr">ta réponse par message →</span><span data-i18n="it">la tua risposta per messaggio →</span></a>
+          </figcaption>
+          <figcaption class="werk-cap">
+            <span data-i18n="de" class="lang-active">Regen oder Meer?</span><span data-i18n="en">Rain or sea?</span><span data-i18n="es">¿Lluvia o mar?</span><span data-i18n="fr">Pluie ou mer ?</span><span data-i18n="it">Pioggia o mare?</span>
+            <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
+            <a class="werk-credit" href="profil-imed-ben-tahar.html"><span data-i18n="de" class="lang-active">Werk: Imed Ben Tahar</span><span data-i18n="en">Work: Imed Ben Tahar</span><span data-i18n="es">Obra: Imed Ben Tahar</span><span data-i18n="fr">Œuvre : Imed Ben Tahar</span><span data-i18n="it">Opera: Imed Ben Tahar</span></a>
+            <a class="werk-antwort" href="https://ig.me/m/offfen.schaffensmenschen" target="_blank" rel="noopener"><span data-i18n="de" class="lang-active">deine antwort per nachricht →</span><span data-i18n="en">your answer by message →</span><span data-i18n="es">tu respuesta por mensaje →</span><span data-i18n="fr">ta réponse par message →</span><span data-i18n="it">la tua risposta per messaggio →</span></a>
+          </figcaption>
+          <figcaption class="werk-cap">
+            <span data-i18n="de" class="lang-active">Wer taucht da auf?</span><span data-i18n="en">Who is emerging there?</span><span data-i18n="es">¿Quién emerge ahí?</span><span data-i18n="fr">Qui émerge là ?</span><span data-i18n="it">Chi emerge da lì?</span>
+            <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
+            <a class="werk-credit" href="profil-j-blue.html"><span data-i18n="de" class="lang-active">Werk: J. Blue</span><span data-i18n="en">Work: J. Blue</span><span data-i18n="es">Obra: J. Blue</span><span data-i18n="fr">Œuvre : J. Blue</span><span data-i18n="it">Opera: J. Blue</span></a>
+            <a class="werk-antwort" href="https://ig.me/m/offfen.schaffensmenschen" target="_blank" rel="noopener"><span data-i18n="de" class="lang-active">deine antwort per nachricht →</span><span data-i18n="en">your answer by message →</span><span data-i18n="es">tu respuesta por mensaje →</span><span data-i18n="fr">ta réponse par message →</span><span data-i18n="it">la tua risposta per messaggio →</span></a>
+          </figcaption>
+          <figcaption class="werk-cap">
             <span data-i18n="de" class="lang-active">Was trägt sie auf dem Kopf?</span><span data-i18n="en">What is she carrying on her head?</span><span data-i18n="es">¿Qué lleva en la cabeza?</span><span data-i18n="fr">Que porte-t-elle sur la tête ?</span><span data-i18n="it">Cosa porta sulla testa?</span>
             <small><span data-i18n="de" class="lang-active">zuletzt gezeigt</span><span data-i18n="en">recently shown</span><span data-i18n="es">mostrado hace poco</span><span data-i18n="fr">montré récemment</span><span data-i18n="it">mostrato di recente</span></small>
             <a class="werk-credit" href="profil-nasser-sanad.html"><span data-i18n="de" class="lang-active">Werk: Nasser Sanad</span><span data-i18n="en">Work: Nasser Sanad</span><span data-i18n="es">Obra: Nasser Sanad</span><span data-i18n="fr">Œuvre : Nasser Sanad</span><span data-i18n="it">Opera: Nasser Sanad</span></a>
@@ -720,7 +761,7 @@
 
     <section class="raum">
       <p class="raum-label"><span data-i18n="de" class="lang-active">kein feed. ein raum.</span><span data-i18n="en">no feed. a space.</span><span data-i18n="es">sin feed. un espacio.</span><span data-i18n="fr">pas de feed. un espace.</span><span data-i18n="it">niente feed. uno spazio.</span></p>
-      <div class="raum-strip"><img src="s-raum-7.jpg" alt="Gewölbekeller im grünen Licht mit einer Gestalt" loading="lazy"><img src="s-raum-1.jpg" alt="Verlassenes Haus, überwuchert vom Grün" loading="lazy"><img src="s-raum-2.jpg" alt="Enge Treppe nach unten" loading="lazy"><img src="s-raum-3.jpg" alt="Zwei Klappstühle, gelb und blau, vor einer Backsteinwand" loading="lazy"><img src="s-raum-4.jpg" alt="Ein einzelner Klappstuhl vor einer rauen Wand" loading="lazy"><img src="s-raum-5.jpg" alt="Verrostete Spirale an der Wand" loading="lazy"><img src="s-raum-6.jpg" alt="Leerer Raum mit Holzbalken" loading="lazy"></div>
+      <div class="raum-strip"><img src="raum-7.jpg" alt="Gewölbekeller im grünen Licht mit einer Gestalt" loading="eager"><img src="raum-1.jpg" alt="Verlassenes Haus, überwuchert vom Grün" loading="lazy"><img src="raum-2.jpg" alt="Enge Treppe nach unten" loading="lazy"><img src="raum-3.jpg" alt="Zwei Klappstühle, gelb und blau, vor einer Backsteinwand" loading="lazy"><img src="raum-4.jpg" alt="Ein einzelner Klappstuhl vor einer rauen Wand" loading="lazy"><img src="raum-5.jpg" alt="Verrostete Spirale an der Wand" loading="lazy"><img src="raum-6.jpg" alt="Leerer Raum mit Holzbalken" loading="lazy"></div>
       <p class="raum-swipe"><span data-i18n="de" class="lang-active">wisch weiter →</span><span data-i18n="en">swipe on →</span><span data-i18n="es">desliza →</span><span data-i18n="fr">glisse →</span><span data-i18n="it">scorri →</span></p>
       <p class="raum-text">
         <span data-i18n="de" class="lang-active">Kunst braucht einen Bildschirm und einen Raum. Hier wird OFFFEN ganz real: ein Raum für Atelier-Events und Begegnung. Komm rein.</span>
@@ -741,22 +782,22 @@
 
     <section class="warum">
       <p class="headline">
-        <span data-i18n="de" class="lang-active">Warum <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen">.</span>
-        <span data-i18n="en">Why <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen">.</span><span data-i18n="es">Por qué <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen">.</span><span data-i18n="fr">Pourquoi <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen">.</span><span data-i18n="it">Perché <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen">.</span>
+        <span data-i18n="de" class="lang-active">Warum <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen">.</span>
+        <span data-i18n="en">Why <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen">.</span><span data-i18n="es">Por qué <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen">.</span><span data-i18n="fr">Pourquoi <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen">.</span><span data-i18n="it">Perché <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen">.</span>
       </p>
       <p class="body">
         <span data-i18n="de" class="lang-active">Ein Werk ist mehr als sein Ergebnis. Dahinter stehen Fragen: Was bewegt dich? Was inspiriert dich? Wo hat es angefangen?
         Zwischenstände, Umwege und Versuche ohne Namen hatten bisher keinen Ort.
-        <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen"> ist dieser Ort: Hier ist der Prozess genauso interessant wie das Ergebnis selbst.</span>
+        <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen"> ist dieser Ort: Hier ist der Prozess genauso interessant wie das Ergebnis selbst.</span>
         <span data-i18n="en">A work is more than its result. Behind it are questions: What moves you? What inspires you? Where did it begin?
         Stages, detours and attempts without a name had no place to go.
-        <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen"> is that place: here the process is as interesting as the result itself.</span><span data-i18n="es">Una obra es más que su resultado. Detrás hay preguntas: ¿Qué te mueve? ¿Qué te inspira? ¿Dónde empezó?
+        <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen"> is that place: here the process is as interesting as the result itself.</span><span data-i18n="es">Una obra es más que su resultado. Detrás hay preguntas: ¿Qué te mueve? ¿Qué te inspira? ¿Dónde empezó?
         Las etapas intermedias, los desvíos y los intentos sin nombre no tenían dónde ir.
-        <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen"> es ese lugar: aquí el proceso es tan interesante como el resultado mismo.</span><span data-i18n="fr">Une œuvre est plus que son résultat. Derrière elle, il y a des questions : qu'est-ce qui te touche ? qu'est-ce qui t'inspire ? où tout a-t-il commencé ?
+        <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen"> es ese lugar: aquí el proceso es tan interesante como el resultado mismo.</span><span data-i18n="fr">Une œuvre est plus que son résultat. Derrière elle, il y a des questions : qu'est-ce qui te touche ? qu'est-ce qui t'inspire ? où tout a-t-il commencé ?
         Les étapes intermédiaires, les détours et les essais sans nom n'avaient nulle part où aller.
-        <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen"> est ce lieu : ici, le processus est aussi intéressant que le résultat lui-même.</span><span data-i18n="it">Un'opera è più del suo risultato. Dietro ci sono domande: cosa ti muove? cosa ti ispira? dove è cominciato tutto?
+        <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen"> est ce lieu : ici, le processus est aussi intéressant que le résultat lui-même.</span><span data-i18n="it">Un'opera è più del suo risultato. Dietro ci sono domande: cosa ti muove? cosa ti ispira? dove è cominciato tutto?
         Le tappe intermedie, le deviazioni e i tentativi senza nome non hanno mai avuto un luogo.
-        <img class="logo-inline" src="offfen-logo-klein.jpg" alt="offfen"> è questo luogo: qui il processo è interessante quanto il risultato stesso.</span>
+        <img class="logo-inline" src="offfen-logo.jpeg" alt="offfen"> è questo luogo: qui il processo è interessante quanto il risultato stesso.</span>
       </p>
       <p class="body" style="font-weight:600; color:var(--ink); margin-top:1.6rem;">
         <span data-i18n="de" class="lang-active">Anders heißt: ohne Erlaubnis.</span>
@@ -793,7 +834,7 @@
     </section>
 
     <section class="gruender">
-      <div class="foto"><img src="s-bernd-neichsner.jpg" alt="Bernd Neichsner"></div>
+      <div class="foto"><img src="bernd-neichsner.jpg" alt="Bernd Neichsner"></div>
       <div>
         <p class="label"><span data-i18n="de" class="lang-active">Die Idee</span><span data-i18n="en">The idea</span><span data-i18n="es">La idea</span><span data-i18n="fr">L'idée</span><span data-i18n="it">L'idea</span></p>
         <p class="name">Bernd Neichsner</p>
@@ -814,11 +855,11 @@
       </a>
     </section>
 
-    <section style="text-align:center; margin:0 0 6vh; padding-top:2.6rem; border-top:1px solid rgba(239,230,200,0.14);">
+    <section style="text-align:center; margin:0 0 6vh; padding-top:2.6rem; border-top:1px solid rgba(241,238,230,0.14);">
       <p style="font-size:0.78rem; letter-spacing:0.2em; text-transform:lowercase; color:var(--gold); font-weight:600; margin-bottom:0.8rem;">
         <span data-i18n="de" class="lang-active">Folg dem Prozess</span><span data-i18n="en">Follow the process</span><span data-i18n="es">Sigue el proceso</span><span data-i18n="fr">Suis le processus</span><span data-i18n="it">Segui il processo</span>
       </p>
-      <a href="https://instagram.com/offfen.schaffensmenschen" target="_blank" rel="noopener" style="font-family:'Space Grotesk', sans-serif; font-size:1.3rem; color:var(--cream); text-decoration:none; border-bottom:1px solid rgba(239,230,200,0.4);">
+      <a href="https://instagram.com/offfen.schaffensmenschen" target="_blank" rel="noopener" style="font-family:'Space Grotesk', sans-serif; font-size:1.3rem; color:var(--cream); text-decoration:none; border-bottom:1px solid rgba(241,238,230,0.4);">
         @offfen.schaffensmenschen
       </a>
     </section>
@@ -890,7 +931,7 @@
   var box=document.querySelector('.werk-karussell');
   var feld=document.querySelector('.werk-blick');
   if(!box||!feld) return;
-  var IDS=['nasser','sergio','steffen','matteo','larry','luna','francis','kelly','tina','burton','tommy','kirsten','miguel','johannes','zinnia','farbraum','claudia','cino','millan','roberto','sara','izalord','torres','nico','horekb','k','k2','anna2','lupo','anna','wsk','dkr79','pierre','nick','lentini','lentini2','lentini3','kaan','samuel','luca'];
+  var IDS=['zbigniew','jo','lasse','glitter','imed','jblue','nasser','sergio','steffen','matteo','larry','luna','francis','kelly','tina','burton','tommy','kirsten','miguel','johannes','zinnia','farbraum','claudia','cino','millan','roberto','sara','izalord','torres','nico','horekb','k','k2','anna2','lupo','anna','wsk','dkr79','pierre','nick','lentini','lentini2','lentini3','kaan','samuel','luca'];
   var caps=[].slice.call(document.querySelectorAll('.werk-cap'));
   var btns=[].slice.call(feld.querySelectorAll('.blick-btn'));
   var daten=null, mein={};
