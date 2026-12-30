@@ -314,6 +314,12 @@
   header.site-header nav{ display:flex; align-items:center; gap:1.1rem; flex-wrap:wrap; }
   .kc{text-transform:none !important;}
   .lb-title{text-transform:none !important;}
+
+  /* v-teilen */
+  .share-bar{ max-width:720px; margin:2.4rem auto 0; padding:0 1.2rem; text-align:center; }
+  .share-btn{ font-family:'Jost',sans-serif; text-transform:lowercase; letter-spacing:0.18em; font-weight:600; font-size:0.8rem; padding:0.95rem 1.8rem; border:1.5px solid currentColor; background:transparent; color:inherit; cursor:pointer; }
+  .share-btn:hover{ opacity:.8; }
+  .share-note{ display:block; margin-top:.6rem; font-size:.8rem; opacity:.75; min-height:1.2em; }
 </style>
 <style>html,body{background-color:#2a2c2f !important; background-image:url(tafel-dunkel.jpg) !important; background-size:1000px auto !important; background-attachment:scroll !important;} .site-header{background:rgba(42,44,47,0.82) !important; backdrop-filter:blur(6px);}</style><style>footer a[href^="mailto"]{color:#b49a3f !important; text-decoration-color:rgba(180,154,63,0.55) !important;}</style></head>
 <body>
@@ -377,6 +383,10 @@
         <li><span class="k">instagram</span><span class="v"><a href="https://www.instagram.com/kira.open.heart/" target="_blank" rel="noopener">@kira.open.heart</a></span></li>
       </ul>
       <p class="info-hint"><span data-i18n="de" class="lang-active">jede person entscheidet selbst, was hier steht.</span><span data-i18n="en">each person decides what appears here.</span><span data-i18n="es">cada persona decide qué aparece aquí.</span><span data-i18n="fr">chaque personne décide de ce qui apparaît ici.</span></p>
+    </div>
+    <div class="share-bar">
+      <button type="button" class="share-btn" id="share-btn"><span data-i18n="de" class="lang-active">Diese Seite teilen</span><span data-i18n="en">Share this page</span><span data-i18n="es">Compartir esta página</span><span data-i18n="fr">Partager cette page</span><span data-i18n="it">Condividi questa pagina</span></button>
+      <span class="share-note" id="share-note" aria-live="polite"></span>
     </div>
   </main>
   <footer>
@@ -458,5 +468,19 @@
     })();
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
+<script>
+(function(){
+  var b=document.getElementById('share-btn'); if(!b) return;
+  var n=document.getElementById('share-note');
+  var msg={de:'Link kopiert',en:'Link copied',es:'Enlace copiado',fr:'Lien copié',it:'Link copiato'};
+  b.addEventListener('click',function(){
+    var url=location.href.split('#')[0], title=document.title;
+    if(navigator.share){ navigator.share({title:title,url:url}).catch(function(){}); return; }
+    var done=function(){ n.textContent=msg[document.documentElement.lang]||msg.de; };
+    if(navigator.clipboard&&navigator.clipboard.writeText){ navigator.clipboard.writeText(url).then(done,function(){ n.textContent=url; }); }
+    else { n.textContent=url; }
+  });
+})();
+</script>
 </body>
 </html>
