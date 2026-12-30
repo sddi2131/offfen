@@ -192,7 +192,17 @@
   .a-vielesmehr .frame-inner{ background:linear-gradient(155deg,#9a9d9c,#6c6547) !important; color:#232527 !important; }
   @media (max-width:640px){ header.site-header{ flex-wrap:wrap; gap:0.7rem 1rem !important; padding:1rem 1.1rem !important; } header.site-header nav{ margin-left:0 !important; width:100%; flex-wrap:wrap; gap:0.5rem 1.1rem !important; } header.site-header a span, header.site-header nav a{ letter-spacing:0.12em !important; } }
 </style>
-<style>html,body{background-color:#2a2c2f !important; background-image:url(tafel-dunkel.jpg) !important; background-size:1000px auto !important; background-attachment:scroll !important;} .site-header{background:rgba(42,44,47,0.82) !important; backdrop-filter:blur(6px);}</style><style>footer a[href^="mailto"]{color:#b49a3f !important; text-decoration-color:rgba(180,154,63,0.55) !important;}</style></head>
+<style>html,body{background-color:#2a2c2f !important; background-image:url(tafel-dunkel.jpg) !important; background-size:1000px auto !important; background-attachment:scroll !important;} .site-header{background:rgba(42,44,47,0.82) !important; backdrop-filter:blur(6px);}</style><style>footer a[href^="mailto"]{color:#b49a3f !important; text-decoration-color:rgba(180,154,63,0.55) !important;}
+  /* v-filter */
+  .people-count{ text-align:center; font-family:'Jost',sans-serif; text-transform:lowercase; letter-spacing:0.06em; font-size:.95rem; color:rgba(241,238,230,0.8); margin:0 0 1.2rem; }
+  .people-count b{ color:#b49a3f; font-size:1.4rem; margin-right:.25em; }
+  .filter-bar{ display:flex; gap:.5rem; overflow-x:auto; padding:.2rem 1rem 1rem; margin:0 -1rem 1rem; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
+  .filter-bar::-webkit-scrollbar{ display:none; }
+  .filter-chip{ flex:0 0 auto; font-family:'Jost',sans-serif; text-transform:lowercase; letter-spacing:0.12em; font-size:.78rem; font-weight:600; padding:.6rem 1rem; background:transparent; color:#f1eee6; border:1.5px solid rgba(241,238,230,0.35); cursor:pointer; }
+  .filter-chip.active{ background:#b49a3f; color:#2a2c2f; border-color:#b49a3f; }
+  .person-avatar{ position:relative; }
+  .neu-badge{ position:absolute; top:.4rem; left:.4rem; z-index:2; background:#b49a3f; color:#2a2c2f; font-family:'Jost',sans-serif; text-transform:lowercase; letter-spacing:0.12em; font-size:.68rem; font-weight:700; padding:.2rem .5rem; }
+</style></head>
 <body>
 
   <header class="site-header">
@@ -224,8 +234,11 @@
       <span data-i18n="en">The creators behind OFFFEN — artists, creatives and free spirits.</span><span data-i18n="es">Las personas creadoras detrás de OFFFEN: artistas, creativas y espíritus libres.</span><span data-i18n="fr">Les personnes créatrices derrière OFFFEN : artistes, créatifs et esprits libres.</span>
     </p>
 
+    <p class="people-count"><b id="people-n">68</b> <span data-i18n="de" class="lang-active">Menschen mit eigener Seite — die neuesten zuerst</span><span data-i18n="en">people with their own page — newest first</span><span data-i18n="es">personas con su propia página — las más nuevas primero</span><span data-i18n="fr">personnes avec leur propre page — les plus récentes d’abord</span><span data-i18n="it">persone con la loro pagina — le più recenti per prime</span></p>
+    <div class="filter-bar" role="group" aria-label="filter"><button type="button" class="filter-chip active" data-filter="alle"><span data-i18n="de" class="lang-active">Alle</span><span data-i18n="en">All</span><span data-i18n="es">Todos</span><span data-i18n="fr">Tous</span><span data-i18n="it">Tutti</span></button><button type="button" class="filter-chip" data-filter="malerei"><span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span><span data-i18n="it">Pittura</span></button><button type="button" class="filter-chip" data-filter="zeichnung"><span data-i18n="de" class="lang-active">Zeichnung &amp; Grafik</span><span data-i18n="en">Drawing &amp; graphics</span><span data-i18n="es">Dibujo y gráfica</span><span data-i18n="fr">Dessin et gravure</span><span data-i18n="it">Disegno e grafica</span></button><button type="button" class="filter-chip" data-filter="foto"><span data-i18n="de" class="lang-active">Foto &amp; Film</span><span data-i18n="en">Photo &amp; film</span><span data-i18n="es">Foto y cine</span><span data-i18n="fr">Photo et film</span><span data-i18n="it">Foto e film</span></button><button type="button" class="filter-chip" data-filter="raum"><span data-i18n="de" class="lang-active">Skulptur &amp; Raum</span><span data-i18n="en">Sculpture &amp; space</span><span data-i18n="es">Escultura y espacio</span><span data-i18n="fr">Sculpture et espace</span><span data-i18n="it">Scultura e spazio</span></button><button type="button" class="filter-chip" data-filter="mehr"><span data-i18n="de" class="lang-active">Mehr</span><span data-i18n="en">More</span><span data-i18n="es">Más</span><span data-i18n="fr">Plus</span><span data-i18n="it">Altro</span></button></div>
     <div class="people-grid">
-      <a class="person-card" href="profil.html">
+
+      <a class="person-card" data-cat="mehr" href="profil.html">
         <div class="person-avatar"><img src="bernd-neichsner.jpg" alt="Bernd Neichsner"></div>
         <div class="person-info">
           <div class="person-name">Bernd Neichsner</div>
@@ -236,8 +249,7 @@
         </div>
       </a>
 
-
-      <a class="person-card" href="profil-isasi.html">
+      <a class="person-card" data-cat="raum" href="profil-isasi.html">
         <div class="person-avatar"><img src="sddi-avatar.jpg?v=2" alt="S de Isasi"></div>
         <div class="person-info">
           <div class="person-name">S de Isasi</div>
@@ -248,529 +260,139 @@
         </div>
       </a>
 
-      <a class="person-card" href="profil-samuel.html">
-        <div class="person-avatar"><img src="samuel-avatar.jpg" alt="Samuel Guerrero"></div>
+<a class="person-card" data-cat="malerei" href="profil-craig-odonnell.html">
+        <div class="person-avatar"><span class="neu-badge"><span data-i18n="de" class="lang-active">neu</span><span data-i18n="en">new</span><span data-i18n="es">nuevo</span><span data-i18n="fr">nouveau</span><span data-i18n="it">nuovo</span></span><img src="craig-avatar.jpg" alt="Craig O’Donnell"></div>
         <div class="person-info">
-          <div class="person-name">Samuel Guerrero</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-luca-dietrich.html">
-        <div class="person-avatar"><img src="luca-dietrich-avatar.jpg" alt="Luca Dietrich"></div>
-        <div class="person-info">
-          <div class="person-name">Luca Dietrich</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Architektur</span><span data-i18n="en">Architecture</span><span data-i18n="es">Arquitectura</span><span data-i18n="fr">Architecture</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-ex-connolly.html">
-        <div class="person-avatar"><img src="ex-connolly-avatar.jpg" alt="Ex-Connolly"></div>
-        <div class="person-info">
-          <div class="person-name">Ex-Connolly</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Fotografie</span>
-            <span data-i18n="en">Photography</span><span data-i18n="es">Fotografía</span><span data-i18n="fr">Photographie</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-kaan.html">
-        <div class="person-avatar"><img src="kaan-werk-1.jpg" alt="Kaan İşcan"></div>
-        <div class="person-info">
-          <div class="person-name">Kaan İşcan</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Zeichnung &amp; Malerei</span>
-            <span data-i18n="en">Drawing &amp; painting</span><span data-i18n="es">Dibujo y pintura</span><span data-i18n="fr">Dessin et peinture</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-nick-ghafari.html">
-        <div class="person-avatar"><img src="nick-werk-1.jpg" alt="Nick Ghafari"></div>
-        <div class="person-info">
-          <div class="person-name">Nick Ghafari</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-pierre-dole.html">
-        <div class="person-avatar"><img src="pierre-avatar.jpg" alt="Pierre Dole"></div>
-        <div class="person-info">
-          <div class="person-name">Pierre Dole</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-lena.html">
-        <div class="person-avatar"><img src="lena-werk-1.jpg" alt="Lena Isasi"></div>
-        <div class="person-info">
-          <div class="person-name">Lena Isasi</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Landschaftsarchitektur &amp; Zeichnung</span>
-            <span data-i18n="en">Landscape architecture &amp; drawing</span><span data-i18n="es">Arquitectura del paisaje y dibujo</span><span data-i18n="fr">Architecture du paysage et dessin</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-lentini.html">
-        <div class="person-avatar"><img src="lentini-avatar.jpg" alt="lentini.arte"></div>
-        <div class="person-info">
-          <div class="person-name">lentini.arte</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-dkr79.html">
-        <div class="person-avatar"><img src="dkr79-avatar.jpg" alt="DKR79"></div>
-        <div class="person-info">
-          <div class="person-name">DKR79</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Kunst</span>
-            <span data-i18n="en">Art</span><span data-i18n="es">Arte</span><span data-i18n="fr">Art</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-wirsindkunst.html">
-        <div class="person-avatar"><img src="wsk-avatar.jpg" alt="Betti &amp; André"></div>
-        <div class="person-info">
-          <div class="person-name">Betti &amp; André</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Kunst</span>
-            <span data-i18n="en">Art</span><span data-i18n="es">Arte</span><span data-i18n="fr">Art</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-anna-beyer.html">
-        <div class="person-avatar"><img src="anna-avatar.jpg" alt="Anna Beyer"></div>
-        <div class="person-info">
-          <div class="person-name">Anna Beyer</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-lupo-sol.html">
-        <div class="person-avatar"><img src="lupo-avatar.jpg" alt="Lupo Sol"></div>
-        <div class="person-info">
-          <div class="person-name">Lupo Sol</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-horekb.html">
-        <div class="person-avatar"><img src="horekb-avatar.jpg" alt="Horekb"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Horekb</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Mixed Media</span><span data-i18n="en">Mixed media</span><span data-i18n="es">Técnica mixta</span><span data-i18n="fr">Technique mixte</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-nicomuzzu.html">
-        <div class="person-avatar"><img src="nico-avatar.jpg" alt="nicomuzzu"></div>
-        <div class="person-info">
-          <div class="person-name">nicomuzzu</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-k.html">
-        <div class="person-avatar"><img src="k-avatar.jpg" alt="K"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">K</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Digitale Kunst</span><span data-i18n="en">Digital art</span><span data-i18n="es">Arte digital</span><span data-i18n="fr">Art numérique</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-torresypeones.html">
-        <div class="person-avatar"><img src="torres-avatar.jpg" alt="TORRESYPEONES"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">TORRESYPEONES</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-izalord.html">
-        <div class="person-avatar"><img src="izalord-avatar.jpg" alt="Izalord"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Izalord</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-sara-manglano.html">
-        <div class="person-avatar"><img src="sara-avatar.jpg" alt="Sara Manglano"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Sara Manglano</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-jesus-millan.html">
-        <div class="person-avatar"><img src="millan-avatar.jpg" alt="Jesús Millán Cueva"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Jesús Millán Cueva</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-roberto-cafarotti.html">
-        <div class="person-avatar"><img src="roberto-avatar.jpg" alt="Roberto Cafarotti"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Roberto Cafarotti</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-farbraum-k.html">
-        <div class="person-avatar"><img src="sandra-foto.jpg" style="object-position:center 30%;" alt="farbraum_k"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">farbraum_k</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-claudia.html">
-        <div class="person-avatar"><img src="claudia-avatar.jpg" alt="PoptonicArt by Claudia Sauter"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">PoptonicArt by Claudia Sauter</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-tommy-boureaux.html">
-        <div class="person-avatar"><img src="tommy-foto.jpg" style="object-position:center 25%;" alt="Tommy Boureaux"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Tommy Boureaux</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-zinnia-clavo.html">
-        <div class="person-avatar"><img src="zinnia-foto.jpg" style="object-position:center 45%;" alt="Zinnia Clavo"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Zinnia Clavo</div>
+          <div class="person-name" style="text-transform:none;">Craig O’Donnell</div>
           <div class="person-role">
             <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-miguel-sancho.html">
-        <div class="person-avatar"><img src="miguel-avatar.jpg" alt="Miguel Sancho"></div>
+
+      <a class="person-card" data-cat="malerei" href="profil-martin-john-brookes.html">
+        <div class="person-avatar"><span class="neu-badge"><span data-i18n="de" class="lang-active">neu</span><span data-i18n="en">new</span><span data-i18n="es">nuevo</span><span data-i18n="fr">nouveau</span><span data-i18n="it">nuovo</span></span><img src="martin-avatar.jpg" alt="Martin John Brookes"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Miguel Sancho</div>
+          <div class="person-name" style="text-transform:none;">Martin John Brookes</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Zeichnung & Mischtechnik</span><span data-i18n="en">Drawing & mixed media</span><span data-i18n="es">Dibujo y técnica mixta</span><span data-i18n="fr">Dessin & technique mixte</span>
+            <span data-i18n="de" class="lang-active">Aquarell</span><span data-i18n="en">Watercolour</span><span data-i18n="es">Acuarela</span><span data-i18n="fr">Aquarelle</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-kirsten-raabe.html">
-        <div class="person-avatar"><img src="kirsten-avatar.jpg" alt="Kirsten Raabe"></div>
+
+      <a class="person-card" data-cat="foto" href="profil-charlotte-rosenborg-eriksen.html">
+        <div class="person-avatar"><span class="neu-badge"><span data-i18n="de" class="lang-active">neu</span><span data-i18n="en">new</span><span data-i18n="es">nuevo</span><span data-i18n="fr">nouveau</span><span data-i18n="it">nuovo</span></span><img src="charlotte-avatar.jpg" alt="Charlotte Rosenborg Eriksen"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Kirsten Raabe</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-tina-bevilacqua.html">
-        <div class="person-avatar"><img src="tina-avatar.jpg" alt="Tina Bevilacqua"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Tina Bevilacqua</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-cino-angioni.html">
-        <div class="person-avatar"><img src="cino-avatar.jpg" alt="Cino Angioni"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Cino Angioni</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-johannes-deimling.html">
-        <div class="person-avatar"><img src="johannes-avatar.jpg" alt="BBB Johannes Deimling"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">BBB Johannes Deimling</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Performance</span>
-            <span data-i18n="en">Performance</span><span data-i18n="es">Performance</span><span data-i18n="fr">Performance</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-francis-germain.html">
-        <div class="person-avatar"><img src="francis-avatar.jpg" alt="Francis Germain"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Francis Germain</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Zeichnung</span>
-            <span data-i18n="en">Drawing</span><span data-i18n="es">Dibujo</span><span data-i18n="fr">Dessin</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-nina-gard.html">
-        <div class="person-avatar"><img src="nina-avatar.jpg" alt="Nina Gard"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Nina Gard</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Musik · Film</span>
-            <span data-i18n="en">Music · Film</span><span data-i18n="es">Música · Cine</span><span data-i18n="fr">Musique · Cinéma</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-burton-fabrice.html">
-        <div class="person-avatar"><img src="burton-avatar.jpg" alt="Fabrice"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Fabrice</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei · Skulptur</span>
-            <span data-i18n="en">Painting · Sculpture</span><span data-i18n="es">Pintura · Escultura</span><span data-i18n="fr">Peinture · Sculpture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-kelly.html">
-        <div class="person-avatar"><img src="kelly-avatar.jpg" alt="Kelly Wilder Art"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Kelly Wilder Art</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Porträt</span>
-            <span data-i18n="en">Portrait</span><span data-i18n="es">Retrato</span><span data-i18n="fr">Portrait</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-umberto-tanzi.html">
-        <div class="person-avatar"><img src="umberto-avatar.jpg" alt="Umberto Tanzi"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Umberto Tanzi</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-anne-riard.html">
-        <div class="person-avatar"><img src="anne-avatar.jpg" alt="Anne Riard"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Anne Riard</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Pastell</span>
-            <span data-i18n="en">Pastel</span><span data-i18n="es">Pastel</span><span data-i18n="fr">Pastel</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-vera-torres.html">
-        <div class="person-avatar"><img src="vera-avatar.jpg" alt="Vera Torres"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Vera Torres</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Skulptur</span>
-            <span data-i18n="en">Sculpture</span><span data-i18n="es">Escultura</span><span data-i18n="fr">Sculpture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-don-rieck.html">
-        <div class="person-avatar"><img src="don-rieck-avatar.jpg" alt="Don Rieck"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Don Rieck</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Mischtechnik</span>
-            <span data-i18n="en">Mixed media</span><span data-i18n="es">Técnica mixta</span><span data-i18n="fr">Techniques mixtes</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-pablo-martin.html">
-        <div class="person-avatar"><img src="pablo-martin-avatar.jpg" alt="Pablo Martín"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Pablo Martín</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Collage · Acryl</span>
-            <span data-i18n="en">Collage · Acrylic</span><span data-i18n="es">Collage · Acrílico</span><span data-i18n="fr">Collage · Acrylique</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-luna-linocut.html">
-        <div class="person-avatar"><img src="luna-avatar.jpg" alt="Luna Linocut"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Luna Linocut</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Linolschnitt</span>
-            <span data-i18n="en">Linocut</span><span data-i18n="es">Linograbado</span><span data-i18n="fr">Linogravure</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-larry.html">
-        <div class="person-avatar"><img src="larry-avatar.jpg" alt="Larry"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Larry</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-matteo-piga.html">
-        <div class="person-avatar"><img src="matteo-piga-avatar.jpg" alt="Matteo Piga"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Matteo Piga</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-vojtech-mica.html">
-        <div class="person-avatar"><img src="vojtech-mica-avatar.jpg" alt="Vojtěch Míča"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Vojtěch Míča</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Skulptur</span>
-            <span data-i18n="en">Sculpture</span><span data-i18n="es">Escultura</span><span data-i18n="fr">Sculpture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-vittorio-meta.html">
-        <div class="person-avatar"><img src="vittorio-meta-avatar.jpg" alt="Vittorio Meta"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Vittorio Meta</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-sergio-garabatos.html">
-        <div class="person-avatar"><img src="sergio-avatar.jpg" alt="Sergio Garabatos"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Sergio Garabatos</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Zeichnung</span>
-            <span data-i18n="en">Drawing</span><span data-i18n="es">Dibujo</span><span data-i18n="fr">Dessin</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-chris-nin.html">
-        <div class="person-avatar"><img src="chris-werk-1.jpg" alt="Wertstoff Chris Nin"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Wertstoff Chris Nin</div>
+          <div class="person-name" style="text-transform:none;">Charlotte Rosenborg Eriksen</div>
           <div class="person-role">
             <span data-i18n="de" class="lang-active">Fotografie</span><span data-i18n="en">Photography</span><span data-i18n="es">Fotografía</span><span data-i18n="fr">Photographie</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-domingo-laya.html">
-        <div class="person-avatar"><img src="domingo-laya-avatar.jpg" alt="Domingo Laya"></div>
+
+      <a class="person-card" data-cat="zeichnung" href="profil-laksmi-luma.html">
+        <div class="person-avatar"><span class="neu-badge"><span data-i18n="de" class="lang-active">neu</span><span data-i18n="en">new</span><span data-i18n="es">nuevo</span><span data-i18n="fr">nouveau</span><span data-i18n="it">nuovo</span></span><img src="laksmi-avatar.jpg" alt="Laksmì Luma"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Domingo Laya</div>
+          <div class="person-name" style="text-transform:none;">Laksmì Luma</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+            <span data-i18n="de" class="lang-active">Zeichnung</span><span data-i18n="en">Drawing</span><span data-i18n="es">Dibujo</span><span data-i18n="fr">Dessin</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-steffen-schwarz.html">
-        <div class="person-avatar"><img src="steffen-avatar.jpg" alt="Steffen Schwarz"></div>
+
+      <a class="person-card" data-cat="malerei" href="profil-j-blue.html">
+        <div class="person-avatar"><span class="neu-badge"><span data-i18n="de" class="lang-active">neu</span><span data-i18n="en">new</span><span data-i18n="es">nuevo</span><span data-i18n="fr">nouveau</span><span data-i18n="it">nuovo</span></span><img src="jblue-avatar.jpg" alt="J. Blue"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Steffen Schwarz</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Fotografie</span><span data-i18n="en">Photography</span><span data-i18n="es">Fotografía</span><span data-i18n="fr">Photographie</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-nasser-sanad.html">
-        <div class="person-avatar"><img src="nasser-avatar.jpg" alt="Dr. Nasser Ahmed Abdulkawi Sanad"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Dr. Nasser Ahmed Abdulkawi Sanad</div>
+          <div class="person-name" style="text-transform:none;">J. Blue</div>
           <div class="person-role">
             <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-inci-brush.html">
-        <div class="person-avatar"><img src="inci-avatar.jpg" alt="incisbrush"></div>
+
+      <a class="person-card" data-cat="malerei zeichnung" href="profil-zbigniew-czapla.html">
+        <div class="person-avatar"><span class="neu-badge"><span data-i18n="de" class="lang-active">neu</span><span data-i18n="en">new</span><span data-i18n="es">nuevo</span><span data-i18n="fr">nouveau</span><span data-i18n="it">nuovo</span></span><img src="zbigniew-avatar.jpg" alt="Zbigniew Czapla"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">incisbrush</div>
+          <div class="person-name" style="text-transform:none;">Zbigniew Czapla</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+            <span data-i18n="de" class="lang-active">Malerei · Illustration</span><span data-i18n="en">Painting · Illustration</span><span data-i18n="es">Pintura · Ilustración</span><span data-i18n="fr">Peinture · Illustration</span>
           </div>
         </div>
       </a>
 
-      <a class="person-card" href="profil-robin-luker.html">
-        <div class="person-avatar"><img src="robin-luker-avatar.jpg" alt="Robin Luker"></div>
+      <a class="person-card" data-cat="malerei" href="profil-jo-oreguy.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="jo-avatar.jpg" alt="Jo Oreguy"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Robin Luker</div>
+          <div class="person-name" style="text-transform:none;">Jo Oreguy</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
 
-      <a class="person-card" href="profil-guillermo-arismendi.html">
-        <div class="person-avatar"><img src="guillermo-avatar.jpg" alt="Guillermo Arismendi"></div>
+      <a class="person-card" data-cat="malerei zeichnung" href="profil-sou-ogura.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="sou-avatar.jpg" alt="浮酔絵老師 小倉宗"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Guillermo Arismendi</div>
+          <div class="person-name" style="text-transform:none;">浮酔絵老師 小倉宗</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Digitale Malerei</span>
-            <span data-i18n="en">Digital painting</span><span data-i18n="es">Pintura digital</span><span data-i18n="fr">Peinture numérique</span>
+            <span data-i18n="de" class="lang-active">Malerei · Zeichnung</span><span data-i18n="en">Painting · Drawing</span><span data-i18n="es">Pintura · Dibujo</span><span data-i18n="fr">Peinture · Dessin</span>
           </div>
         </div>
       </a>
 
-      <a class="person-card" href="profil-natalie-cartwright.html">
-        <div class="person-avatar"><img src="natalie-avatar.jpg" alt="Natalie Cartwright"></div>
+      <a class="person-card" data-cat="malerei zeichnung" href="profil-lasse-povlsen.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="lasse-avatar.jpg" alt="Lasse Povlsen"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Natalie Cartwright</div>
+          <div class="person-name" style="text-transform:none;">Lasse Povlsen</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span>
-            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+            <span data-i18n="de" class="lang-active">Malerei · Druckgrafik</span><span data-i18n="en">Painting · Printmaking</span><span data-i18n="es">Pintura · Grabado</span><span data-i18n="fr">Peinture · Gravure</span>
           </div>
         </div>
       </a>
 
-      <a class="person-card" href="profil-glitter-and-nightmares.html">
-        <div class="person-avatar"><img src="glitter-avatar.jpg" alt="Glitter and Nightmares"></div>
+      <a class="person-card" data-cat="malerei" href="profil-deto.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="deto-avatar.jpg" alt="DETO"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">DETO</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Fluid Art</span><span data-i18n="en">Fluid art</span><span data-i18n="es">Fluid art</span><span data-i18n="fr">Fluid art</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-imed-ben-tahar.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="imed-avatar.jpg" alt="Imed Ben Tahar"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Imed Ben Tahar</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-cece.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="cece-avatar.jpg" alt="Cefora"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Cefora</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="foto" href="profil-loopanima.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="loopanima-avatar.jpg" alt="Loopanima"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Loopanima</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Animation</span>
+            <span data-i18n="en">Animation</span><span data-i18n="es">Animación</span><span data-i18n="fr">Animation</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-glitter-and-nightmares.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="glitter-avatar.jpg" alt="Glitter and Nightmares"></div>
         <div class="person-info">
           <div class="person-name" style="text-transform:none;">Glitter and Nightmares</div>
           <div class="person-role">
@@ -780,127 +402,564 @@
         </div>
       </a>
 
-      <a class="person-card" href="profil-loopanima.html">
-        <div class="person-avatar"><img src="loopanima-avatar.jpg" alt="Loopanima"></div>
+      <a class="person-card" data-cat="malerei" href="profil-natalie-cartwright.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="natalie-avatar.jpg" alt="Natalie Cartwright"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Loopanima</div>
+          <div class="person-name" style="text-transform:none;">Natalie Cartwright</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Animation</span>
-            <span data-i18n="en">Animation</span><span data-i18n="es">Animación</span><span data-i18n="fr">Animation</span>
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-cece.html">
-        <div class="person-avatar"><img src="cece-avatar.jpg" alt="Cefora"></div>
+
+      <a class="person-card" data-cat="malerei" href="profil-guillermo-arismendi.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="guillermo-avatar.jpg" alt="Guillermo Arismendi"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Cefora</div>
+          <div class="person-name" style="text-transform:none;">Guillermo Arismendi</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Digitale Malerei</span>
+            <span data-i18n="en">Digital painting</span><span data-i18n="es">Pintura digital</span><span data-i18n="fr">Peinture numérique</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-robin-luker.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="robin-luker-avatar.jpg" alt="Robin Luker"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Robin Luker</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-inci-brush.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="inci-avatar.jpg" alt="incisbrush"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">incisbrush</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-nasser-sanad.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="nasser-avatar.jpg" alt="Dr. Nasser Ahmed Abdulkawi Sanad"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Dr. Nasser Ahmed Abdulkawi Sanad</div>
           <div class="person-role">
             <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
 
-      <a class="person-card" href="profil-imed-ben-tahar.html">
-        <div class="person-avatar"><img src="imed-avatar.jpg" alt="Imed Ben Tahar"></div>
+      <a class="person-card" data-cat="foto" href="profil-steffen-schwarz.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="steffen-avatar.jpg" alt="Steffen Schwarz"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Imed Ben Tahar</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-deto.html">
-        <div class="person-avatar"><img src="deto-avatar.jpg" alt="DETO"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">DETO</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Fluid Art</span><span data-i18n="en">Fluid art</span><span data-i18n="es">Fluid art</span><span data-i18n="fr">Fluid art</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-lasse-povlsen.html">
-        <div class="person-avatar"><img src="lasse-avatar.jpg" alt="Lasse Povlsen"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Lasse Povlsen</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei · Druckgrafik</span><span data-i18n="en">Painting · Printmaking</span><span data-i18n="es">Pintura · Grabado</span><span data-i18n="fr">Peinture · Gravure</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-sou-ogura.html">
-        <div class="person-avatar"><img src="sou-avatar.jpg" alt="浮酔絵老師 小倉宗"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">浮酔絵老師 小倉宗</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei · Zeichnung</span><span data-i18n="en">Painting · Drawing</span><span data-i18n="es">Pintura · Dibujo</span><span data-i18n="fr">Peinture · Dessin</span>
-          </div>
-        </div>
-      </a>
-
-
-      <a class="person-card" href="profil-jo-oreguy.html">
-        <div class="person-avatar"><img src="jo-avatar.jpg" alt="Jo Oreguy"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Jo Oreguy</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-zbigniew-czapla.html">
-        <div class="person-avatar"><img src="zbigniew-avatar.jpg" alt="Zbigniew Czapla"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Zbigniew Czapla</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei · Illustration</span><span data-i18n="en">Painting · Illustration</span><span data-i18n="es">Pintura · Ilustración</span><span data-i18n="fr">Peinture · Illustration</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-j-blue.html">
-        <div class="person-avatar"><img src="jblue-avatar.jpg" alt="J. Blue"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">J. Blue</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
-          </div>
-        </div>
-      </a>
-      <a class="person-card" href="profil-laksmi-luma.html">
-        <div class="person-avatar"><img src="laksmi-avatar.jpg" alt="Laksmì Luma"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Laksmì Luma</div>
-          <div class="person-role">
-            <span data-i18n="de" class="lang-active">Zeichnung</span><span data-i18n="en">Drawing</span><span data-i18n="es">Dibujo</span><span data-i18n="fr">Dessin</span>
-          </div>
-        </div>
-      </a>
-
-      <a class="person-card" href="profil-charlotte-rosenborg-eriksen.html">
-        <div class="person-avatar"><img src="charlotte-avatar.jpg" alt="Charlotte Rosenborg Eriksen"></div>
-        <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Charlotte Rosenborg Eriksen</div>
+          <div class="person-name" style="text-transform:none;">Steffen Schwarz</div>
           <div class="person-role">
             <span data-i18n="de" class="lang-active">Fotografie</span><span data-i18n="en">Photography</span><span data-i18n="es">Fotografía</span><span data-i18n="fr">Photographie</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-martin-john-brookes.html">
-        <div class="person-avatar"><img src="martin-avatar.jpg" alt="Martin John Brookes"></div>
+
+      <a class="person-card" data-cat="malerei" href="profil-domingo-laya.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="domingo-laya-avatar.jpg" alt="Domingo Laya"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Martin John Brookes</div>
+          <div class="person-name" style="text-transform:none;">Domingo Laya</div>
           <div class="person-role">
-            <span data-i18n="de" class="lang-active">Aquarell</span><span data-i18n="en">Watercolour</span><span data-i18n="es">Acuarela</span><span data-i18n="fr">Aquarelle</span>
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
-      <a class="person-card" href="profil-craig-odonnell.html">
-        <div class="person-avatar"><img src="craig-avatar.jpg" alt="Craig O’Donnell"></div>
+
+      <a class="person-card" data-cat="foto" href="profil-chris-nin.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="chris-werk-1.jpg" alt="Wertstoff Chris Nin"></div>
         <div class="person-info">
-          <div class="person-name" style="text-transform:none;">Craig O’Donnell</div>
+          <div class="person-name" style="text-transform:none;">Wertstoff Chris Nin</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Fotografie</span><span data-i18n="en">Photography</span><span data-i18n="es">Fotografía</span><span data-i18n="fr">Photographie</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="zeichnung" href="profil-sergio-garabatos.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="sergio-avatar.jpg" alt="Sergio Garabatos"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Sergio Garabatos</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Zeichnung</span>
+            <span data-i18n="en">Drawing</span><span data-i18n="es">Dibujo</span><span data-i18n="fr">Dessin</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-vittorio-meta.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="vittorio-meta-avatar.jpg" alt="Vittorio Meta"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Vittorio Meta</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="raum" href="profil-vojtech-mica.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="vojtech-mica-avatar.jpg" alt="Vojtěch Míča"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Vojtěch Míča</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Skulptur</span>
+            <span data-i18n="en">Sculpture</span><span data-i18n="es">Escultura</span><span data-i18n="fr">Sculpture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-matteo-piga.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="matteo-piga-avatar.jpg" alt="Matteo Piga"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Matteo Piga</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-larry.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="larry-avatar.jpg" alt="Larry"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Larry</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="zeichnung" href="profil-luna-linocut.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="luna-avatar.jpg" alt="Luna Linocut"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Luna Linocut</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Linolschnitt</span>
+            <span data-i18n="en">Linocut</span><span data-i18n="es">Linograbado</span><span data-i18n="fr">Linogravure</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei zeichnung" href="profil-pablo-martin.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="pablo-martin-avatar.jpg" alt="Pablo Martín"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Pablo Martín</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Collage · Acryl</span>
+            <span data-i18n="en">Collage · Acrylic</span><span data-i18n="es">Collage · Acrílico</span><span data-i18n="fr">Collage · Acrylique</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="mehr" href="profil-don-rieck.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="don-rieck-avatar.jpg" alt="Don Rieck"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Don Rieck</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Mischtechnik</span>
+            <span data-i18n="en">Mixed media</span><span data-i18n="es">Técnica mixta</span><span data-i18n="fr">Techniques mixtes</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="raum" href="profil-vera-torres.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="vera-avatar.jpg" alt="Vera Torres"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Vera Torres</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Skulptur</span>
+            <span data-i18n="en">Sculpture</span><span data-i18n="es">Escultura</span><span data-i18n="fr">Sculpture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-anne-riard.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="anne-avatar.jpg" alt="Anne Riard"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Anne Riard</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Pastell</span>
+            <span data-i18n="en">Pastel</span><span data-i18n="es">Pastel</span><span data-i18n="fr">Pastel</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-umberto-tanzi.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="umberto-avatar.jpg" alt="Umberto Tanzi"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Umberto Tanzi</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-kelly.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="kelly-avatar.jpg" alt="Kelly Wilder Art"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Kelly Wilder Art</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Porträt</span>
+            <span data-i18n="en">Portrait</span><span data-i18n="es">Retrato</span><span data-i18n="fr">Portrait</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei raum" href="profil-burton-fabrice.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="burton-avatar.jpg" alt="Fabrice"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Fabrice</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei · Skulptur</span>
+            <span data-i18n="en">Painting · Sculpture</span><span data-i18n="es">Pintura · Escultura</span><span data-i18n="fr">Peinture · Sculpture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="foto" href="profil-nina-gard.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="nina-avatar.jpg" alt="Nina Gard"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Nina Gard</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Musik · Film</span>
+            <span data-i18n="en">Music · Film</span><span data-i18n="es">Música · Cine</span><span data-i18n="fr">Musique · Cinéma</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="zeichnung" href="profil-francis-germain.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="francis-avatar.jpg" alt="Francis Germain"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Francis Germain</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Zeichnung</span>
+            <span data-i18n="en">Drawing</span><span data-i18n="es">Dibujo</span><span data-i18n="fr">Dessin</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="raum" href="profil-johannes-deimling.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="johannes-avatar.jpg" alt="BBB Johannes Deimling"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">BBB Johannes Deimling</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Performance</span>
+            <span data-i18n="en">Performance</span><span data-i18n="es">Performance</span><span data-i18n="fr">Performance</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-cino-angioni.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="cino-avatar.jpg" alt="Cino Angioni"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Cino Angioni</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-tina-bevilacqua.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="tina-avatar.jpg" alt="Tina Bevilacqua"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Tina Bevilacqua</div>
           <div class="person-role">
             <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-kirsten-raabe.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="kirsten-avatar.jpg" alt="Kirsten Raabe"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Kirsten Raabe</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="zeichnung" href="profil-miguel-sancho.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="miguel-avatar.jpg" alt="Miguel Sancho"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Miguel Sancho</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Zeichnung & Mischtechnik</span><span data-i18n="en">Drawing & mixed media</span><span data-i18n="es">Dibujo y técnica mixta</span><span data-i18n="fr">Dessin & technique mixte</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-zinnia-clavo.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="zinnia-foto.jpg" style="object-position:center 45%;" alt="Zinnia Clavo"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Zinnia Clavo</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span><span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-tommy-boureaux.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="tommy-foto.jpg" style="object-position:center 25%;" alt="Tommy Boureaux"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Tommy Boureaux</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-claudia.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="claudia-avatar.jpg" alt="PoptonicArt by Claudia Sauter"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">PoptonicArt by Claudia Sauter</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-farbraum-k.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="sandra-foto.jpg" style="object-position:center 30%;" alt="farbraum_k"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">farbraum_k</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-roberto-cafarotti.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="roberto-avatar.jpg" alt="Roberto Cafarotti"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Roberto Cafarotti</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-jesus-millan.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="millan-avatar.jpg" alt="Jesús Millán Cueva"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Jesús Millán Cueva</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-sara-manglano.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="sara-avatar.jpg" alt="Sara Manglano"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Sara Manglano</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-izalord.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="izalord-avatar.jpg" alt="Izalord"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Izalord</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-torresypeones.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="torres-avatar.jpg" alt="TORRESYPEONES"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">TORRESYPEONES</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="mehr" href="profil-k.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="k-avatar.jpg" alt="K"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">K</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Digitale Kunst</span><span data-i18n="en">Digital art</span><span data-i18n="es">Arte digital</span><span data-i18n="fr">Art numérique</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-nicomuzzu.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="nico-avatar.jpg" alt="nicomuzzu"></div>
+        <div class="person-info">
+          <div class="person-name">nicomuzzu</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="mehr" href="profil-horekb.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="horekb-avatar.jpg" alt="Horekb"></div>
+        <div class="person-info">
+          <div class="person-name" style="text-transform:none;">Horekb</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Mixed Media</span><span data-i18n="en">Mixed media</span><span data-i18n="es">Técnica mixta</span><span data-i18n="fr">Technique mixte</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-lupo-sol.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="lupo-avatar.jpg" alt="Lupo Sol"></div>
+        <div class="person-info">
+          <div class="person-name">Lupo Sol</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-anna-beyer.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="anna-avatar.jpg" alt="Anna Beyer"></div>
+        <div class="person-info">
+          <div class="person-name">Anna Beyer</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="mehr" href="profil-wirsindkunst.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="wsk-avatar.jpg" alt="Betti &amp; André"></div>
+        <div class="person-info">
+          <div class="person-name">Betti &amp; André</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Kunst</span>
+            <span data-i18n="en">Art</span><span data-i18n="es">Arte</span><span data-i18n="fr">Art</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="mehr" href="profil-dkr79.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="dkr79-avatar.jpg" alt="DKR79"></div>
+        <div class="person-info">
+          <div class="person-name">DKR79</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Kunst</span>
+            <span data-i18n="en">Art</span><span data-i18n="es">Arte</span><span data-i18n="fr">Art</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-lentini.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="lentini-avatar.jpg" alt="lentini.arte"></div>
+        <div class="person-info">
+          <div class="person-name">lentini.arte</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="zeichnung raum" href="profil-lena.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="lena-werk-1.jpg" alt="Lena Isasi"></div>
+        <div class="person-info">
+          <div class="person-name">Lena Isasi</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Landschaftsarchitektur &amp; Zeichnung</span>
+            <span data-i18n="en">Landscape architecture &amp; drawing</span><span data-i18n="es">Arquitectura del paisaje y dibujo</span><span data-i18n="fr">Architecture du paysage et dessin</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-pierre-dole.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="pierre-avatar.jpg" alt="Pierre Dole"></div>
+        <div class="person-info">
+          <div class="person-name">Pierre Dole</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-nick-ghafari.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="nick-werk-1.jpg" alt="Nick Ghafari"></div>
+        <div class="person-info">
+          <div class="person-name">Nick Ghafari</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei zeichnung" href="profil-kaan.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="kaan-werk-1.jpg" alt="Kaan İşcan"></div>
+        <div class="person-info">
+          <div class="person-name">Kaan İşcan</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Zeichnung &amp; Malerei</span>
+            <span data-i18n="en">Drawing &amp; painting</span><span data-i18n="es">Dibujo y pintura</span><span data-i18n="fr">Dessin et peinture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="foto" href="profil-ex-connolly.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="ex-connolly-avatar.jpg" alt="Ex-Connolly"></div>
+        <div class="person-info">
+          <div class="person-name">Ex-Connolly</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Fotografie</span>
+            <span data-i18n="en">Photography</span><span data-i18n="es">Fotografía</span><span data-i18n="fr">Photographie</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="raum" href="profil-luca-dietrich.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="luca-dietrich-avatar.jpg" alt="Luca Dietrich"></div>
+        <div class="person-info">
+          <div class="person-name">Luca Dietrich</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Architektur</span><span data-i18n="en">Architecture</span><span data-i18n="es">Arquitectura</span><span data-i18n="fr">Architecture</span>
+          </div>
+        </div>
+      </a>
+
+      <a class="person-card" data-cat="malerei" href="profil-samuel.html">
+        <div class="person-avatar"><img loading="lazy" decoding="async" src="samuel-avatar.jpg" alt="Samuel Guerrero"></div>
+        <div class="person-info">
+          <div class="person-name">Samuel Guerrero</div>
+          <div class="person-role">
+            <span data-i18n="de" class="lang-active">Malerei</span>
+            <span data-i18n="en">Painting</span><span data-i18n="es">Pintura</span><span data-i18n="fr">Peinture</span>
           </div>
         </div>
       </a>
@@ -939,5 +998,21 @@
   </script>
 
   <script defer src="/_vercel/insights/script.js"></script>
+<script>
+(function(){
+  var chips=[].slice.call(document.querySelectorAll('.filter-chip'));
+  var cards=[].slice.call(document.querySelectorAll('.person-card'));
+  var n=document.getElementById('people-n');
+  chips.forEach(function(c){ c.addEventListener('click',function(){
+    var f=c.getAttribute('data-filter'), shown=0;
+    chips.forEach(function(x){ x.classList.toggle('active',x===c); });
+    cards.forEach(function(card){
+      var ok=(f==='alle')||((card.getAttribute('data-cat')||'').split(' ').indexOf(f)>-1);
+      card.style.display=ok?'':'none'; if(ok) shown++;
+    });
+    if(n) n.textContent=shown;
+  }); });
+})();
+</script>
 </body>
 </html>
