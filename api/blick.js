@@ -2,7 +2,7 @@
 // gespeichert werden nur zÃ¤hler, keine namen, keine ip-adressen.
 const URL_ = process.env.KV_REST_API_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN;
-const WERKE = ['sara', 'izalord', 'torres', 'nico', 'horekb', 'k', 'anna2', 'lupo', 'anna', 'wsk', 'dkr79', 'pierre', 'nick', 'lena', 'lentini', 'kaan', 'samuel', 'luca'];
+const WERKE = ['sara', 'izalord', 'torres', 'nico', 'horekb', 'k', 'anna2', 'lupo', 'anna', 'wsk', 'dkr79', 'pierre', 'nick', 'lena', 'lentini', 'kaan', 'samuel', 'luca', 'florez', 'samara', 'craig', 'martin', 'charlotte', 'laksmi', 'jblue', 'zbigniew', 'jo', 'sou', 'lasse', 'nasser', 'sergio', 'steffen', 'matteo', 'larry', 'luna', 'francis', 'kelly', 'tina', 'burton', 'tommy', 'kirsten', 'miguel', 'johannes', 'zinnia', 'farbraum', 'claudia', 'cino', 'millan', 'roberto', 'k2', 'lentini2', 'lentini3'];
 const ZEICHEN = ['ruhe', 'funke', 'raetsel', 'spannung'];
 
 async function redis(befehle) {
