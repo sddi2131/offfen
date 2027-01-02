@@ -1,8 +1,8 @@
-// dein blick: zählt, wie oft ein zeichen unter einem werk gesetzt wurde.
-// gespeichert werden nur zähler, keine namen, keine ip-adressen.
+// dein blick: zÃ¤hlt, wie oft ein zeichen unter einem werk gesetzt wurde.
+// gespeichert werden nur zÃ¤hler, keine namen, keine ip-adressen.
 const URL_ = process.env.KV_REST_API_URL;
 const TOKEN = process.env.KV_REST_API_TOKEN;
-const WERKE = ['nasser', 'sergio', 'steffen', 'vittorio', 'matteo', 'larry', 'luna', 'anneriard', 'francis', 'kelly', 'sara', 'izalord', 'torres', 'nico', 'horekb', 'k', 'anna2', 'lupo', 'anna', 'wsk', 'dkr79', 'pierre', 'nick', 'lena', 'lentini', 'kaan', 'samuel', 'luca', 'claudia', 'cino', 'millan', 'roberto', 'k2', 'lentini2', 'lentini3', 'farbraum', 'zinnia', 'tommy', 'tina', 'burton', 'kirsten', 'miguel', 'johannes', 'zbigniew', 'jo', 'lasse', 'glitter', 'imed', 'jblue'];
+const WERKE = ['sara', 'izalord', 'torres', 'nico', 'horekb', 'k', 'anna2', 'lupo', 'anna', 'wsk', 'dkr79', 'pierre', 'nick', 'lena', 'lentini', 'kaan', 'samuel', 'luca', 'florez', 'samara', 'craig', 'martin', 'charlotte', 'laksmi', 'jblue', 'zbigniew', 'jo', 'sou', 'lasse', 'nasser', 'sergio', 'steffen', 'matteo', 'larry', 'luna', 'francis', 'kelly', 'tina', 'burton', 'tommy', 'kirsten', 'miguel', 'johannes', 'zinnia', 'farbraum', 'claudia', 'cino', 'millan', 'roberto', 'k2', 'lentini2', 'lentini3'];
 const ZEICHEN = ['ruhe', 'funke', 'raetsel', 'spannung'];
 
 async function redis(befehle) {
@@ -52,6 +52,6 @@ module.exports = async (req, res) => {
     }
     res.status(405).json({ fehler: 'methode' });
   } catch (e) {
-    res.status(500).json({ fehler: 'fehler' });
+    res.status(500).json({ fehler: 'fehler', grund: String(e && e.message) });
   }
 };
